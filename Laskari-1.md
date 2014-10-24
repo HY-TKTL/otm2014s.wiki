@@ -4,7 +4,7 @@ Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekem
 
 ## 1 
 
-* Tutustu [JUnit-ohjeeseen](../Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
+* Tutustu [JUnit-ohjeeseen](Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
 * Lukiessasi tee testit myös itse
 * Lisää lopuksi lyyrakortille seuraavat testit:
     - Maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
@@ -79,7 +79,7 @@ Tee laskurille seuraavat testit:
 
 ## 3
 
-* Tutustu [debuggeriohjeeseen](../Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
+* Tutustu [debuggeriohjeeseen](Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
 * Lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
 ## 4
