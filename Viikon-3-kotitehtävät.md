@@ -6,7 +6,7 @@ Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../raw/
 
 ## 1.
 
-Monopoli ks. esim. [wikipedia](http://fi.wikipedia.org/wiki/Monopoli_%28peli%29) on varmasti kaikkien tuntema lautapeli. Tehdään alustava luokkakaavio, joka kuvaa peliä. Kaaviota tarkennetaan ehkä myöhemmin. Tässä vaiheessa kyseessä voisi olla oikeastaan minkä tahansa nopalla pelattavan lautapelin karkean tason luokkakaavio. Oikeassa monopolissahan on rahaa, taloja, hotelleja ym, mutta unohdetaan ne nyt. 
+Monopoli (ks. esim. [wikipedia](http://fi.wikipedia.org/wiki/Monopoli_%28peli%29)) on varmasti kaikkien tuntema lautapeli. Tehdään alustava luokkakaavio, joka kuvaa peliä. Kaaviota tarkennetaan ehkä myöhemmin. Tässä vaiheessa kyseessä voisi olla oikeastaan minkä tahansa nopalla pelattavan lautapelin karkean tason luokkakaavio. Oikeassa monopolissahan on rahaa, taloja, hotelleja ym, mutta unohdetaan ne nyt. 
 
 Pelin kuvaus siinä tarkkuudessa, mikä meitä nyt kiinnostaa, on seuraavassa:
 
