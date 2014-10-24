@@ -1,10 +1,10 @@
-Ennen laskareita tee [etukäteen tehtävät tehtävät](wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t)
+Ennen laskareita tee [etukäteen tehtävät tehtävät](../Viikon-1-kotitehtävät).
 
 Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
 ## 1 
 
-* Tutustu [JUnit-ohjeeseen](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
+* Tutustu [JUnit-ohjeeseen](../Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
 * Lukiessasi tee testit myös itse
 * Lisää lopuksi lyyrakortille seuraavat testit:
     - Maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
@@ -79,7 +79,7 @@ Tee laskurille seuraavat testit:
 
 ## 3
 
-* Tutustu [debuggeriohjeeseen](wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
+* Tutustu [debuggeriohjeeseen](../Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
 * Lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
 ## 4
