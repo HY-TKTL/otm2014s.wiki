@@ -6,7 +6,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Etukäteen tehtävät](viikon-1-kotiteht%C3%A4v%C3%A4t)  
    - [Paikanpäällä tehtävät](laskari-1)
 
-* [JUnit-ohje](https://github.com/HY-TKTL/otm2014s/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
+* [JUnit-ohje](Ohje-JUnit%3Ain-k%C3%A4ytt%C3%B6%C3%B6n)
 * [Debuggeriohje](Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
 
 ## Laskari 2
