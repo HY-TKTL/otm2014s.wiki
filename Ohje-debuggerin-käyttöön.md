@@ -53,11 +53,11 @@ Suorita vielä viimeinen komento Step over:illa. Tulostus näkyy Output-välileh
 
 ### Mahdollisia ongelmia
 
-#### entä jos variables-välilehti en näy?
+#### Entä jos variables-välilehti en näy?
 
 Joskus käy niin, että välilehti "häviää". Sen saa takaisin valitsemalla yläpalkista Window > Debugging > Variables
 
-#### entä jos output-välilehteä ei näy?
+#### Entä jos output-välilehteä ei näy?
 
 Output saattaa myös "hävitä". Saat sen takaisin valitsemalla yläpalkista Window > Output > Output
 
