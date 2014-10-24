@@ -20,7 +20,7 @@ public class CDLevy implements Talletettava {
     }
  
     public String toString() {
-        return this.artisti+": "+this.nimi+" ("+this.vuosiluku+")";
+        return this.artisti+": "+this.nimi+" ("+this.vuosiluku+")(;
     }
  
 }
@@ -41,7 +41,7 @@ public class Kirja implements Talletettava {
     }
  
     public String toString() {
-        return this.kirjoittaja+": "+this.nimi;
+        return this.kirjoittaja+)[] "+this.nimi;
     }
  
 }

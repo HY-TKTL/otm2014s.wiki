@@ -1,10 +1,10 @@
 Viikon 3 laskarit pidetään salissa B221.
 
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä "täällä":wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4 oleva tehtävä
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä (täällä)[wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4] oleva tehtävä
 
-Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli "toisen luennon":../blob/master/luennot/luento2.pdf?raw=true kalvoihin sekä "kolmannen luennon":../blob/master/luennot/luento3.pdf?raw=true kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli "luennon 3":../blob/master/luennot/luento3.pdf?raw=true kalvoihin 34-54.
+Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli (toisen luennon)[../blob/master/luennot/luento2.pdf?raw=true] kalvoihin sekä (kolmannen luennon)[../blob/master/luennot/luento3.pdf?raw=true] kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli (luennon 3)[../blob/master/luennot/luento3.pdf?raw=true] kalvoihin 34-54.
 
-h2. 1.
+## 1.
 
 Monopoli ks. esim. "wiki/Monopoli_(peli) on varmasti kaikkien tuntema lautapeli. Tehdään alustava luokkakaavio, joka kuvaa peliä. Kaaviota tarkennetaan ehkä myöhemmin. Tässä vaiheessa kyseessä voisi olla oikeastaan minkä tahansa nopalla pelattavan lautapelin karkean tason luokkakaavio. Oikeassa monopolissahan on rahaa, taloja, hotelleja ym, mutta unohdetaan ne nyt. 
 
@@ -16,7 +16,7 @@ Voit olettaa, että luokat ovat pelilauta, ruutu, pelinappula, pelaaja, noppa ja
 
 Huomaa että isompia luokkamalleja kannattaa tehdä pala kerrallaan. Piirrä ensin vaikkapa kaikki luokat paperille. Mieti yhteyksiä esim. kahden luokan välillä kerrallaan. Jos aikaansaannos ei ole hyvä, heitä paperi roskiin ja aloita alusta. Älä vaivu epätoivoon.
 
-h2. 2.
+## 2.
 
 Tarkastellaan seuraavaa yliopiston kursseihin, niiden esitietovaatimuksiin, kurssitoteutuksiin sekä opettajiin liittyvä tilannetta.
 
@@ -24,11 +24,11 @@ Kurssilla voi olla esitietovaatimuksina useampi muu kurssi. Välttämättä esit
 
 Mallinna tilanne luokkakaaviona. Voit olettaa, että luokat ovat kurssi, kurssitoteutus, koe, laskariryhmä ja henkilökunnan jäsen. Muut tekstissä mainitut käsitteet eivät siis ole luokkia vaan yhteyksiä, yhteyden rooleja tai attribuutteja.
 
-h2. 3.
+## 3.
  
 Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa tilanteen kurssien Ohjelmoinnin perusteet, Ohjelmistotekniikan menetelmät ja Johdatus tietojenkäsittelytieteeseen sekä niiden tämän syksyn toteutusten osalta. Kaikkia laskariryhmiä ei tarvitse oliokaaviossa huomioida.
 
-h2. 4. 
+## 4. 
 
 Tarkastellaan edelliseltä viikolta tuttua matkakorttiohjelmaa. Tällä kertaa tehtävänä on kuvata sekvenssikaaviona main-metodin suorituksen aikaansaama toiminnallisuus. 
 
@@ -134,9 +134,9 @@ public class Main {
 
 Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aikaansaamat olioiden luomiset ja metodien kutsut!
 
-h2. 5.
+## 5.
 
-"Viime viikon laskareissa":wiki/viikon-2-kotiteht%C3%A4v%C3%A4t teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä “Tavara, Matkalaukku ja Lastiruuma”. Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
+(Viime viikon laskareissa)[wiki/viikon-2-kotiteht%C3%A4v%C3%A4t] teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä “Tavara, Matkalaukku ja Lastiruuma”. Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
 
 ``` java
 

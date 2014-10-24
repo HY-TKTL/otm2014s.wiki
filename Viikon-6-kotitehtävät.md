@@ -1,4 +1,4 @@
-h2. 1
+## 1
 
 Asiakaspalaverin aikana järjestelmää tilaava asiakas kertoi seuraavaa:
 
@@ -14,25 +14,25 @@ Käyttäjät voivat myös kommentoida toisten lisäämiä kuvia, sekä antaa nii
 
 *Tee ylläolevasta ohjelmakuvauksesta käyttötapausmalli*. Eli etsi käyttäjät (kertaa viikon 1 kalvoilta mikä on käyttötapauksen käyttäjä eli englanniksi actor), listaa käyttötapaukaukset (tarkkaa kuvausta ei tarvita, nimi, käyttäjät sekä esiehdot riittävät) ja piirrä käyttötapausdiagrammi.
 
-h2. 2
+## 2
 
 Tee ylläolevasta kuvauksesta määrittelyvaiheen luokkakaavio, joka tarkentaa kuvienhallintajärjestelmän käsitteistön ja käsitteiden suhteet. 
 
 HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, älä mieti kuka tekee ja mitä, keskity luokkien olioiden pysyväkuontoisiin yhteyksiin. 
 
-h2. 3
+## 3
 
-Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli "Numerotiedustelu":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/#133numerotiedustelu. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkki"-tyylisesti. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne jossa on oma if-haara jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
+Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli (Numerotiedustelu)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/#133numerotiedustelu.] Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkki"-tyylisesti. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne jossa on oma if-haara jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta esillisestä komennosta abstraktin luokan Komento aliluokkia. 
 
-"Täältä":https://github.com/mluukkai/OTM2013../blob/master/koodi/Numerotiedustelu.zip?raw=true löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
+(Täältä)[https://github.com/mluukkai/OTM2013../blob/master/koodi/Numerotiedustelu.zip?raw=true] löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
 
 Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta ja toimintaperiaatetta ei välttämättä ole aluksi ihan helppo ymmärtää.
 
 *Kuvaa ohjelman rakenne pakkauskaaviona.* Tässä tehtävässä ei ole tarvetta kuvata pakkauskaavion tasolla pakkausten sisällä olevia luokkia.
 
-h2. 4
+## 4
 
 Kuvaa edellisen tehtävän ohjelman rakenne luokkakaaviona.
 
@@ -40,7 +40,7 @@ Huom: oliolla olevan HashMap:in voi ajatella luokkakaavion suhteen olevan samanl
 
 Kaikkia Komennon periviä luokkia ei kaavioon kannata merkitä.
 
-h2. 5
+## 5
 
 Kuvaa sekvenssikaaviona mitä tapahtuu kun edellisen tehtävän pääohjelma käynnistää sovelluksen eli kutsuu metodia @suorita@ ja käyttäjä antaa komentoriville seuraavat syötteet:
 
@@ -56,7 +56,7 @@ Oliolla olevan HashMap:in voi ajatella myös sekvenssikaavion suhteen olevan sam
 
 Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu ja pääohjelma kutsuu luokan Sovellus metodia suorita().
 
-h2. 6
+## 6
 
 Luennoilla ja kalvoissa on mainittu 3 oliosuunnittelun periaatetta:
 
@@ -88,14 +88,14 @@ Tehtävät:
 * Etsi ohjelmoinnin perusteiden ja jatkokurssin sekä tämän kurssin materiaaleista (luentomateriaalista ja laskareista ja mallivastauksista) esimerkkejä (ainakin 3 esimerkkiä) jotka rikkovat jonkun ym. periaatteista. Näytä miten korjaisit tilanteen.
 * Minkä takia em. periaatteet ovat tärkeitä? Saako niitä rikkoa? Missä tilanteissa?
 
-h2. 7 
+## 7 
 
 Luentomonisteessa ja monisteessa mainituilla www-sivuilla on lueteltu joitain koodihajuja (code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihaju yleensä johtaa jossain vaiheessa ongelmiin jos koodia on muutettava. 
 
 Etsi omista ohjelmoinnin perusteiden ja ohjelmoinnin jatkokurssin laskarivastauksistasi tai mallivastauksista tai luentomateriaalista ainakin 4 esimerkkiä, joissa esiintyy jotain koodihajuja.
 
-h2. 8
+## 8
 
-*Anna kurssipalautetta* osoitteessa "http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta":http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta
+*Anna kurssipalautetta* osoitteessa (http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)[http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta]
 
 Haluamme paljon palautetta: mikä toimi, mikä ei, mitä käsiteltiin liikaa mitä liian vähän, jne.

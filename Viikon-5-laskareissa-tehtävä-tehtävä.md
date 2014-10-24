@@ -1,8 +1,8 @@
-h2. 1 ostoskorin ohjelmointi TDD-tekniikalla
+## 1 ostoskorin ohjelmointi TDD-tekniikalla
 
 Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohjelmoida luokan Ostoskori.
 
-Kuten toissaviikon "esimerkkivastauksesta":wiki/olutkaupan-luokkakaavio selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
+Kuten toissaviikon (esimerkkivastauksesta)[wiki/olutkaupan-luokkakaavio] selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
 !http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp!
 
@@ -137,10 +137,10 @@ public class Ostoskori {
 
 Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuitenkaan copypastaa tehtävän koodia, sillä nyt tehtävässä ostoskorissa on pieniä mutta ratkaisevia eroja Ohjan ostoskoriin.
 
-Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin "täältä":https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip 
+Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin (täältä)[https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip] 
 
 
-**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ("JUnit-ohjeita täällä":wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).
+**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ((JUnit-ohjeita täällä)[wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).]
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
@@ -228,9 +228,9 @@ tyhjä kori tarkoittanee että tuotteita ei ole, korin hinta on nolla ja ostoksi
 
 Jos ostoskorissasi on mukana jotain ylimääräistä, refaktoroi koodiasi niin että kaikki turha poistuu. Erityisesti ylimääräisistä oliomuuttujista kannattaa hankkiutua eroon, tarvitset luokalle vain yhden oliomuuttujan, kaikki ylimääräiset tekevät koodista sekavamman ja vaikeammin ylläpidettävän. Jos luokassasi on ylimääräisiä oliomuuttujia, poista ne. Varmista koko ajan testien avulla ettet riko mitään. 
 
-h2. 2 Lyyrakortin refaktorointi
+## 2 Lyyrakortin refaktorointi
 
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen "esimerkkivastauksen":https://github.com/mluukkai/OTM2013/raw/master/koodi/UnicafeDone.zip
+Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen (esimerkkivastauksen)[https://github.com/mluukkai/OTM2013/raw/master/koodi/UnicafeDone.zip]
 
 Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
 

@@ -1,11 +1,11 @@
 Viikon 2 laskarit pidetään salissa B221.
 
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä "täällä":wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4 oleva tehtävä
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä (täällä)[wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4] oleva tehtävä
 
-Tehtävät 1 ja 2 käsittelevät "viikon 1 kalvojen":../blob/master/luennot/luento1.pdf?raw=true 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
-"kalvot 13-33 ja 44-48":../blob/master/luennot/luento2.pdf?raw=true
+Tehtävät 1 ja 2 käsittelevät (viikon 1 kalvojen)[../blob/master/luennot/luento1.pdf?raw=true] 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
+(kalvot 13-33 ja 44-48)[../blob/master/luennot/luento2.pdf?raw=true]
 
-h2. 1
+## 1
 
 Tietojenkäsittelytieteen laitoksen ohjelmistotuotantoprojektien hallinnointia varten tarvitaan tietojärjestelmä, jonka tulisi tukea seuraavanlaista toiminnallisuutta.
 
@@ -13,20 +13,20 @@ bq. Ennen lukukauden alkua asiakkaat lähettävät perustettaville ryhmille teht
 
 Tunnista tietojärjestelmän käyttäjät ja mieti minkälaisia käyttötapauksia järjestelmällä tulisi olla. Käyttötapauksesta riittää mainita nimi ja käyttötapauksen kulku lyhyesti (kuten luennon 1 kalvolla 42). Tee myös käyttötapauskaavio.
 
-h2. 2
+## 2
 
 Kuvaa edellisen tehtävän käyttötapauksista __kaksi__ tarkemmalla tasolla. 
 
-Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta "http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf":http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf,  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__ tarkemman version yhteydessä on käytetty.
+Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta (http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf)[http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf,]  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__ tarkemman version yhteydessä on käytetty.
 
-h2. 3
+## 3
 
 Mallinna Ohjelmoinnin perusteiden tehtävän 89 Kello Java-koodi luokkakaaviona. Kellon koodi löytyy
-"viime viikon laskareista":wiki/viikon-1-kotiteht%C3%A4v%C3%A4t
+(viime viikon laskareista)[wiki/viikon-1-kotiteht%C3%A4v%C3%A4t]
 
 Tee luokkakaavio tarkasti (merkitse kaikki metodit ja attribuutit). Jatkossa riittää että luokkakaavioon merkataan kulloisenkin käyttötilanteen suhteen tärkeimmät metodit/attribuutit. Yleensä ei merkata kuin korkeintaan julkiset metodit ja attribuutit, ei aina niitäkään.
 
-h2. 4
+## 4
 
 Mallinna Ohjelmoinnin jatkokurssin viikon 1 tehtävän 4 Lastiruuma koodi luokkakaaviona.
 
@@ -163,7 +163,7 @@ public class Lastiruuma {
 
 ```
 
-h2. 5
+## 5
 
 Seuraavassa viime viikon tehtävän 2 hieman laajennettu versio. Piirrä koodia vastaava luokkakaavio.
 
@@ -267,6 +267,6 @@ public class Main {
 }
 ```
 
-h2. 6
+## 6
 
 Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa main():in viimeisellä rivillä olevan tilanteen. 

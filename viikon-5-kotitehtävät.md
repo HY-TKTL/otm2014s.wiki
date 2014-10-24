@@ -1,11 +1,11 @@
-h2.  1
+##  1
 
 Terraariossa on monia erilaisia eliöitä. Eliöt ovat joko kasveja tai liikkuvia eliöitä. Kukin eliö kuuluu pysyvästi johonkin lajiin. Osa lajeista on toistensa vihollisia. Yhdellä lajilla voi olla useita eri vihollislajeja. Liikkuvat eliöt muodostavat laumoja. Laumaan kuuluu useita eliöitä, mutta eliö voi kerrallaan kuulua vain yhteen laumaan. Liikkuvat eliöt toteuttavat liikkumisominaisuuden. Liikkumisominaisuus säätelee eliön liikkumista terraariossa. Myös laumat toteuttavat oman liikkumisominaisuutensa joka vaikuttaa jokaisen lauman sisältämän eliön liikkeeseen. Mallinna terraario luokkakaaviona.
 
 
-h2.  2
+##  2
 
- Ohjelmoinnin jatkokurssin viikon 2 "tehtävässä 118":wiki/Tavaroita-ja-laatikoita
+ Ohjelmoinnin jatkokurssin viikon 2 (tehtävässä 118)[wiki/Tavaroita-ja-laatikoita]
 
 Oletetaan että luokkia käyttää seuraava main-metodi:
 
@@ -28,12 +28,12 @@ public class Main {
 
 Kuvaa sekvenssikaaviona mitä tapahtuu kun main suoritetaan. Piirrä myös koodia kuvaava luokkakaavio.
 
-h2.  3 
+##  3 
 
-Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin viikon 4 "tehtävänä 138":wiki/Maatilasimulaattori
+Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin viikon 4 (tehtävänä 138)[wiki/Maatilasimulaattori]
 
 
-h2. 4  
+## 4  
 
 Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan:
 
@@ -61,7 +61,7 @@ Maatila maatila = new Maatila("Esko", new Navetta(new Maitosailio()));
 ```
 
 
-h2.  5
+##  5
 
 Laajennetaan toissaviikolla aloitettua monopolin luokkamallia. Ota pohjaksi oma toissaviikkoinen ratkaisusi tai esimerkkivastaus.
 
@@ -88,11 +88,11 @@ Normaaleille kaduille voi rakentaa korkeintaan 4 taloa tai yhden hotellin. Kadun
 
 Tässä vaiheessa ei vielä liitetä peliin metodeja. Niiden aika tulee seuraavalla viikolla.
 
-h2.  6
+##  6
 
 Ohjelmointikursseilla on tutustuttu sangen hyödylliseen luokkaan ArrayList. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
 
-Etsi "Java-API:sta":http://download.oracle.com/javase/6/docs/api/, ArrayList-luokka.
+Etsi (Java-API:sta)[http://download.oracle.com/javase/6/docs/api/,] ArrayList-luokka.
 
 Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
 
@@ -102,9 +102,9 @@ Piirrä tilanteesta luokkakaavio. Jos kaavio kasvaa liian isoksi, älä tunge ka
  
 ArrayList ja muut oliosäiliöt liittyvät läheisesti kurssin Tietorakenteet aihepiiriin. Erilaisten "oliosäiliöiden" luokkaperhe on erittäin hyödyllinen. Kuten huomataan, on erilaisia säiliöluokkia todella suuri määrä. Joskus onkin haastavaa löytää parhaiten omiin tarpeisiin soveltuva luokka.
 
-Ohjelmoinnin jatkokurssin "viikolla 3":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/ tutustuttiin hieman ArrayListin tapaan toimivaan HashSet-luokkaan. **Miten HashSet sijoittuu Javan luokkahierarkiaan ArrayList:in suhteen? Mikä selittää sen, että HashSet:iä ja ArrayList:iä voi käyttää monin paikoin toistensa tilalla? Mitä eroavaisuuksia löytyy?**
+Ohjelmoinnin jatkokurssin (viikolla 3)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/] tutustuttiin hieman ArrayListin tapaan toimivaan HashSet-luokkaan. **Miten HashSet sijoittuu Javan luokkahierarkiaan ArrayList:in suhteen? Mikä selittää sen, että HashSet:iä ja ArrayList:iä voi käyttää monin paikoin toistensa tilalla? Mitä eroavaisuuksia löytyy?**
 
-h2. 7 
+## 7 
 
 Ohjelmoinnin jatkokurssilla myös HashMap:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
 

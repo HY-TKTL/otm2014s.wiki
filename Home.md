@@ -1,15 +1,15 @@
-h2. Tärkeät linkit
+## Tärkeät linkit
 
 * Luentokalvot: 
-"yleiset asiat":../blob/master/luennot/yleiset.pdf?raw=true "luento1":../blob/master/luennot/luento1.pdf?raw=true "luento2":../blob/master/luennot/luento2.pdf?raw=true "luento3":../blob/master/luennot/luento3.pdf?raw=true "luento4":../blob/master/luennot/luento4.pdf?raw=true "luento5":../blob/master/luennot/luento5.pdf?raw=true "luento6":../blob/master/luennot/luento6.pdf?raw=true
-* "luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (ei kata koko kurssia)
-* "laskarit":wiki/Laskarit
+(yleiset asiat)[../blob/master/luennot/yleiset.pdf?raw=true] (luento1)[../blob/master/luennot/luento1.pdf?raw=true] (luento2)[../blob/master/luennot/luento2.pdf?raw=true] (luento3)[../blob/master/luennot/luento3.pdf?raw=true] (luento4)[../blob/master/luennot/luento4.pdf?raw=true] (luento5)[../blob/master/luennot/luento5.pdf?raw=true] (luento6)[../blob/master/luennot/luento6.pdf?raw=true]
+* (luentomoniste)[http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf] (ei kata koko kurssia)
+* (laskarit)[wiki/Laskarit]
 
-h2. Ajankohtaista
+## Ajankohtaista
 * Ensimmäinen luento: ti 28.10 klo 14-17 luokassa A111
 * Kurssin IRC-kanava: #otm @ IRCnet
 
-h2. Ohjaajat
+## Ohjaajat
 * Arto Vihavainen
 * Joni Salmi
 * Lassi Vapaakallio
@@ -18,7 +18,7 @@ h2. Ohjaajat
 
 Sähköpostit ja muut yhteystiedot löydät laitoksen (Henkilöstö)[http://www.cs.helsinki.fi/henkilosto]-sivun kautta.
 
-h2. Luennot
+## Luennot
 
 | *pvm*   | *aihe* 																				 | *monisteen sivut*   |
 |  28.10. | Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
@@ -28,7 +28,7 @@ h2. Luennot
 |  25.11. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development   |	73-99 			   |
 |  2.12.  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
 
-h2. Laskarit
+## Laskarit
 
 Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteena on kuitenkin se, että osallistutaan yhteen laskaritilaisuuteen joka viikko ja ollaan paikalla laskaritilaisuuden alusta loppuun.
 
@@ -42,9 +42,9 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | Pe 09-12 | B221   | Leo Leppänen		 |
 | Pe 09-12 | BK107  | Joni Salmi		 |
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":wiki/Laskarit
+tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset (täällä)[wiki/Laskarit]
 
-h2. Arvosteluperusteet
+## Arvosteluperusteet
 
 Kurssin kokonaispistemäärä on 36. Pisteistä 24 tulee kokeesta ja 12 laskareista. Läpipääsyyn vaaditaan 18 pistettä, vähintään puolet kokeen pistemäärästä ja vähintään puolet laskareista jaossa olevista pisteistä. Arvosanan 5 saa 32:lla pisteellä.
 
@@ -62,11 +62,11 @@ Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt ko
 
 Kurssikoe alustavasti Ke 17.12. kello 17.00 saleissa A111 ja B123. Tarkista kokeen aika, paikka ja sijainti kurssisivulta viimeistään paria päivää ennen koetta.
 
-h2. Kirjallisuus ja materiaali
+## Kirjallisuus ja materiaali
 
-* "Luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (luvut 1-6)
-* Luentokalvot: "yleiset asiat":../blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/mluukkai/OTM2013../blob/master/luennot/luento6.pdf?raw=true
-* "Laskarit ja niihin liittyvä lisämateriaali":wiki/Laskarit 
+* (Luentomoniste)[http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf] (luvut 1-6)
+* Luentokalvot: (yleiset asiat)[../blob/master/luennot/yleiset.pdf?raw=true] (luento1)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento1.pdf?raw=true] (luento2)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento2.pdf?raw=true] (luento3)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento3.pdf?raw=true] (luento4)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento4.pdf?raw=true] (luento5)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento5.pdf?raw=true] (luento6)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento6.pdf?raw=true]
+* (Laskarit ja niihin liittyvä lisämateriaali)[wiki/Laskarit] 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
 
@@ -77,17 +77,17 @@ Opiskelun tukena voi käyttää esim. seuraavia kirjoja:
 
 Verkosta löytyy paljon vaihtelevatasoista UML-materiaalia, mm:
 
-* Larmanin kirjan luvut 2, 5 ja 6 "täällä":wiki/index.php?title=Articles
-* "Allen Holub's UML Quick Reference":http://www.holub.com/goodies/uml/ on kompakti tiivistelmä tärkeimpien UML-kaavioiden käytöstä
-* Alistair Cockburnin "käyttötapauspohja":http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf
+* Larmanin kirjan luvut 2, 5 ja 6 (täällä)[wiki/index.php?title=Articles]
+* (Allen Holub's UML Quick Reference)[http://www.holub.com/goodies/uml/] on kompakti tiivistelmä tärkeimpien UML-kaavioiden käytöstä
+* Alistair Cockburnin (käyttötapauspohja)[http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf]
 
 Jos löydät hyvää materiaalia verkosta, kerro niin lisätään linkki tänne!
 
-h2. Työkaluja
+## Työkaluja
 
 Ehkä suositeltavimpia kaavionpiirtotyökaluja ovat verkossa toimivat:
-* "http://yuml.me/":http://yuml.me/ luokka- ja käyttötapauskaavioihin  
-* "https://www.websequencediagrams.com/":https://www.websequencediagrams.com/ sekvenssikaavioihin 
+* (http://yuml.me/)[http://yuml.me/] luokka- ja käyttötapauskaavioihin  
+* (https://www.websequencediagrams.com/)[https://www.websequencediagrams.com/] sekvenssikaavioihin 
 
 Laitoksella on opiskelijalisenssi
-"Magic Draw":https://www.cs.helsinki.fi/intranet/group/cinco/teaching/md/ -ohjelmistoon
+(Magic Draw)[https://www.cs.helsinki.fi/intranet/group/cinco/teaching/md/] -ohjelmistoon

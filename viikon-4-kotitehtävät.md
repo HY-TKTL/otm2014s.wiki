@@ -1,6 +1,6 @@
 Tehtävät 1 ja 2 liittyvät luokkakaavioihin. Tehtävät 4 ja 6 liittyvät sekvenssikaavioihin, eli luennon 3 kalvoihin 34-54. Tehtävä 5 liittyy käsiteanalyysiin eli luennon 3 kalvoihin 10-33. 
 
-h2. 1
+## 1
 
 Seuraavassa on lueteltu käsitteitä, jotka ovat jossain suhteessa keskenään. Mitä suhdetyyppiä (normaali yhteys, kompositio, perintä, riippuvuus, ...) kussakin tapauksessa kannattaa käyttää (siis jokaiseen palloon oma suhde). Piirrä esim. pieni luokkakaavio jokaisesta tilanteesta.
 
@@ -14,7 +14,7 @@ Seuraavassa on lueteltu käsitteitä, jotka ovat jossain suhteessa keskenään. 
 * Polku yhdistää kaksi kylää
 * Monopolissa on 2-8 Pelaajaa. Pelaaja voi olla yksittäinen henkilö tai joukkue. Joukkue koostuu yksittäisistä henkilöistö
 
-h2. 2
+## 2
 
 Takaisinmallinna seuraava koodi luokkakaaviona:
 
@@ -99,17 +99,17 @@ public class Opiskelija {
 }
 ```
 
-h2. 3
+## 3
 
 Piirrä edellisen tehtävän koodia vastaava oliokaavio rivin __ohma.lisaaOpiskelija(o2);__ jälkeisestä tilanteesta.
 
-h2. 4
+## 4
 
 Takaisinmallinna tehtävän 2 koodi sekvenssikaaviona. Sekvenssikaavio piirretään tilanteesta, jossa kutsutaan luokan Paaohjelma main-metodia.
 
-h2. 5
+## 5
 
-"Toisissa laskareissa":wiki/viikon-2-kotitehtävät oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
+(Toisissa laskareissa)[wiki/viikon-2-kotitehtävät] oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
 
 Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
 
@@ -119,9 +119,9 @@ Huomioi luennon 3 kalvon 33 toteamus:
 
 __yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee}__
 
-h2. 6.
+## 6.
 
-"AppsForFinland-kilpailuun":http://www.apps4finland.fi osallistuvan "STOPPI-sovelluksen" http://www.apps4finland.fi/kilpailutyo/stoppi/ toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
+(AppsForFinland-kilpailuun)[http://www.apps4finland.fi] osallistuvan "STOPPI-sovelluksen" http://www.apps4finland.fi/kilpailutyo/stoppi/ toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
 
 bq. Matkustaja menee pysäkille, jolta haluaa päästä kyytiin tiettyyn bussiin. Matkustaja käynnistää sovelluksen matkapuhelimessaan. Puhelin tunnistaa pysäkin GPS-paikannusjärjestelmän avulla. Puhelin ilmoittaa sijaintinsa HSL:n verkkopalveluun, joka palauttaa puhelimelle listan pysäkille lähiaikoina saapuvista busseista. HSL:n verkkopalvelu siis tietää kaikkien bussien sijainnin, bussien säännöllisesti lähettämien GPS-paikannustietojen perusteella. Matkustaja valitsee puhelimen näytöllä näytetyistä busseista haluamansa ja painaa pysäytyspyyntönappia. HSL:n verkkopalvelu välittää pysäytyspyynnön bussille ja kertoo puhelimen sovellukselle bussin odotetun saapumisajan. Bussin karttapaikannuslaite osaa varottaa bussin kuljettajaa lähestyttäessä pysäkkiä, jolta on tehty pysähtymispyyntö. Näin bussin kuljettaja osaa vähentää nopeutta pysäkkiä lähestyttäessä. Puhelimen sovellus kysyy säännöllisin väliajoin HSL:n verkkopalvelulta bussin sijaintitiedot ja bussin ollessa lähestymässä pysäkkiä, sovellus ilmaisee asian matkustajalle.
 

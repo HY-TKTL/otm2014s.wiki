@@ -1,10 +1,10 @@
-Ennen laskareita tee "etukäteen tehtävät tehtävät":wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t
+Ennen laskareita tee (etukäteen tehtävät tehtävät)[wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t]
 
 Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
-h2. 1 
+## 1 
 
-* tutustu "JUnit-ohjeeseen":wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
+* tutustu (JUnit-ohjeeseen)[wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n]
 * lukiessasi tee testit myös itse
 * lisää lopuksi lyyrakortille seuraavat testit:
 ** maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
@@ -16,9 +16,9 @@ h2. 1
 
 **HUOM2** on Kirjoita assertEquals-komennot aina siten, että ensimmäisenä parametrina on odotettu tulos ja toisena parametrina testatun metodin antama tulos.
 
-h2. 2
+## 2
 
-Ohjelmoinnin perusteiden tehtävässä 78 (ks. "tehtävänanto":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#78kello_laskurin_avulla) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
+Ohjelmoinnin perusteiden tehtävässä 78 (ks. (tehtävänanto)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#78kello_laskurin_avulla)] ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
 
 ``` java
 public class YlhaaltaRajoitettuLaskuri {
@@ -77,12 +77,12 @@ Tee laskurille seuraavat testit:
 
 **HUOM** on suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
 
-h2. 3
+## 3
 
-* tutustu "debuggeriohjeeseen":wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
+* tutustu (debuggeriohjeeseen)[wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n]
 * lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
-h2. 4
+## 4
 
 Seuraavassa on ylhäältä rajoitetettujen laskureiden avulla muodostettu kello, joka käynnistyy ajassa 23:50:00:
 
@@ -101,7 +101,7 @@ public class Paaohjelma {
          
         int i = 0;
         while (i < 602) {
-            System.out.println(tunnit + ":" + minuutit + ":" +sekunnit);
+            System.out.println(tunnit + ":( + minuutit + )["] +sekunnit);
             sekunnit.seuraava();
             if (sekunnit.arvo() == 0) {
                 minuutit.seuraava();
@@ -117,9 +117,9 @@ public class Paaohjelma {
 ```
 Seuraa debuggerin avulla kellon etenemistä, ensin aikaan 23:51:00 ja sitten vuorokauden vaihtumista aikaan 00:00:00. Askelia puoleen yöhön on niin monta, että etenemistä kannattaa nopeuttaa debuggeriohjeen kohdan "useita breakpointeja ja suorituksen jatkaminen" tyyliin.
 
-h2. 5
+## 5
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle "Lukutilasto":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#79lukutilasto
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle (Lukutilasto)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#79lukutilasto]
 
 Lukutilaston koodi:
 

@@ -1,6 +1,6 @@
-h2. 1
+## 1
 
-Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän "89":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#89kellosta_olio kellosta. Kellon ja sen "viisareina" toimivien rajoitettujen laskurien koodi seuraavassa:
+Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän (89)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#89kellosta_olio] kellosta. Kellon ja sen "viisareina( toimivien rajoitettujen laskurien koodi seuraavassa:
 
 ``` java
 public class Kello {
@@ -32,7 +32,7 @@ public class Kello {
      
     public String toString() {
         // palauttaa kellon merkkijonoesityksen
-        return tunnit.toString() + ":" + minuutit.toString() + ":" + sekunnit.toString();
+        return tunnit.toString() + )["] + minuutit.toString() + ":" + sekunnit.toString();
     }
 }
 
@@ -77,7 +77,7 @@ public class YlhaaltaRajoitettuLaskuri {
 ```
 Huom! Tässä ja seuraavassa tehtävässä sinun ei tarvitse (eikä oikeastaan pidäkään) vielä tietää mitään UMLstä tai mistään muustakaan kuvaustekniikasta. Piirrä vain kuva, joka mielestäsi kuvastaa kelloa. Piirrokset palautetaan laskuharjoitustilaisuudessa, kirjoita piirrokseen myös opiskelijanumerosi!
 
-h2. 2
+## 2
 
 Alla on pätkä Java-koodia. Piirrä kuva tai joukko kuvia jotka havainnollistavat ohjelman toimintaa. Myös tämä tehtävä palautetaan laskareissa nimellä ja opiskelijanumerolla varustettuna.
 

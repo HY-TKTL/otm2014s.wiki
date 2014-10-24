@@ -1,4 +1,4 @@
-h2. JUnit-ohje NetBeansin käyttäjille
+## JUnit-ohje NetBeansin käyttäjille
 
 Tutustutaan yksikkötestien tekemiseen JUnit-testauskehyksen avulla. Yksikkötesteissä testauksen kohteena ovat ohjelman pienimmät rakenneosaset eli yksittäiset oliot ja niiden metodit.
 
@@ -44,7 +44,7 @@ public class LyyraKortti {
 } 
 ```
 
-Palauta mieleen kortin käyttötapa lukemalla "tehtäväkuvaus":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti.
+Palauta mieleen kortin käyttötapa lukemalla (tehtäväkuvaus)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti.]
 
 h3. alkutoimet
 
@@ -52,7 +52,7 @@ Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä o
 
 !http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png!
 
-Jos et osaa käyttää NetBeansia, lue "tämä":http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
+Jos et osaa käyttää NetBeansia, lue (tämä)[http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html] ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
 Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan new > other > Unit Tests > JUnit test > next. Annetaan testiluokalle nimi, esim. LyyraKorttiTest (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio JUnit 4.x
 

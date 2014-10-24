@@ -117,7 +117,7 @@ Askella ohjelmaa eteenpäin ja katso miten muuttujien arvot etenevät.
 
 Kokeile suorittaa ohjelma debuggerilla taupauksessa jossa etsittävä löytyy ja jossa etsittävä ei löydy.
 
-h2. Debugging protip 1
+## Debugging protip 1
 
 Ohjelman vianselvittäminen on hidasta jos syötteen joutuu antamaan aina käsin esim. Scanner:in kautta.
 
@@ -193,7 +193,7 @@ Huomioi miten variables-välilehden näkymä muuttuu kun siirrytään metodin si
 
 !http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug4.png!
 
-h2. Olioita sisältävän ohjelman debuggaaminen
+## Olioita sisältävän ohjelman debuggaaminen
 
 Muutetaan jälleen ohjelmaa. Tee projekti jossa on tehtävästä 1 tuttu LyyraKortti sekä seuraava pääohjelma:
 
@@ -214,7 +214,7 @@ public class Main {
 }
 ```
 
-h2. Olio variables-välilehdellä
+## Olio variables-välilehdellä
 
 Laita main:in ensimmäiselle riville breakpoint ja lähde askeltamaan ohjelmaa Step over:illa (F8).
 
@@ -243,7 +243,7 @@ h3. debuggauksen lopeuts
 
 Painamalla punaista neliöä saadaan käynnissä oleva debuggaussessio lopetettua.
 
-h2. Testin suorituksen debuggaus
+## Testin suorituksen debuggaus
 
 Yksittäiset testit ovat Javaa siinä missä esim. main, joten niiden debuggaus onnistuu myös.
 
