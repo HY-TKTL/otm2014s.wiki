@@ -26,7 +26,7 @@ Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli [Numerotiedustelu]
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta esillisestä komennosta abstraktin luokan Komento aliluokkia. 
 
-[Täältä](https://github.com/mluukkai/OTM2013../raw/master/koodi/Numerotiedustelu.zip?raw=true) löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
+[Täältä](../raw/master/koodi/Numerotiedustelu.zip?raw=true) löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
 
 Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta ja toimintaperiaatetta ei välttämättä ole aluksi ihan helppo ymmärtää.
 
@@ -42,14 +42,16 @@ Kaikkia Komennon periviä luokkia ei kaavioon kannata merkitä.
 
 ## 5
 
-Kuvaa sekvenssikaaviona mitä tapahtuu kun edellisen tehtävän pääohjelma käynnistää sovelluksen eli kutsuu metodia @suorita@ ja käyttäjä antaa komentoriville seuraavat syötteet:
+Kuvaa sekvenssikaaviona mitä tapahtuu kun edellisen tehtävän pääohjelma käynnistää sovelluksen eli kutsuu metodia ```suorita``` ja käyttäjä antaa komentoriville seuraavat syötteet:
 
-@1@
-@pekka@
-@040-1234567@
-@5@
-@pekka@
-@x@
+```
+1
+pekka
+040-1234567
+5
+pekka
+x
+```
 
 
 Oliolla olevan HashMap:in voi ajatella myös sekvenssikaavion suhteen olevan samanlainen kuin ArrayList, eli sitä ei kannattane merkitä kaavioon omana oliona.
