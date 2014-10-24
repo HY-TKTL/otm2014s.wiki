@@ -2,8 +2,6 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 ## Laskari 1
 
-**HUOM: viikon 1 laskarit poikkeuksellisesti salissa BK107**
-
 * Tehtävät:
    - [Etukäteen tehtävät](wiki/viikon-1-kotiteht%C3%A4v%C3%A4t)  
    - [Paikanpäällä tehtävät](wiki/laskari-1)
