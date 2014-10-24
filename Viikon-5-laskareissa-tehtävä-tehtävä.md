@@ -4,7 +4,7 @@ Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohje
 
 Kuten toissaviikon [esimerkkivastauksesta](wiki/olutkaupan-luokkakaavio) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp!
+[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
 
 Luokka Tuote on hyvin suoraviivainen. Tuotteesta tiedetään nimi, hinta ja varastosaldo:
 
@@ -165,7 +165,7 @@ huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuotetta** vaan luomansa Ostos-olion joka "tietää" mistä tuotteesta on kysymys.
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp!
+[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp)
 
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
@@ -213,7 +213,7 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
 
 eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp!
+[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp)
 
 ```
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*

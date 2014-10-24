@@ -46,11 +46,11 @@ public class LyyraKortti {
 
 Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti.)
 
-h3. alkutoimet
+### Alkutoimet
 
 Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png!
+[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png)
 
 Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
@@ -58,11 +58,11 @@ Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla nä
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png!
+[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png)
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
-h3. aloitetaan testien kirjoittaminen
+### Aloitetaan testien kirjoittaminen
 
 Testiluokka näyttää alussa seuraavalta:
 
@@ -132,7 +132,6 @@ Ensimmäinen rivi luo kortin jonka saldoksi tulee 10 euroa. Testin on tarkoitus 
 
 Tarkastus tapahtuu JUnitissa paljon käytettyä assert- eli väittämäkomentoa käyttäen. Komento testaa onko sille ensimmäisenä parametrina annettu odotettu tulos sama kuin toisena parametrina oleva testissä saatu tulos.
 
-
 Seuraavaksi ajetaan testi (Run > Test project tai alt F6) ja toivotaan että testi menee läpi.
 
 ``` java
@@ -143,7 +142,7 @@ Seuraavaksi ajetaan testi (Run > Test project tai alt F6) ja toivotaan että tes
     }
 ```
 
-eli metodikutsun palauttamaa arvoa ei oteta erikseen talteen muuttujaan vaan sitä kutsutaan suoraan assertEquals-vertailun sisällä. Käy niin, että ennen kuin varsinainen vertailu suoritetaan, tehdään metodikutsu ja vertailtavaksi tulee metodin palauttama arvo.
+Eli metodikutsun palauttamaa arvoa ei oteta erikseen talteen muuttujaan vaan sitä kutsutaan suoraan assertEquals-vertailun sisällä. Käy niin, että ennen kuin varsinainen vertailu suoritetaan, tehdään metodikutsu ja vertailtavaksi tulee metodin palauttama arvo.
 
 Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan edellistä testiä siten että se ei mene läpi (assertEqualsissa väitetään että saldo olisi 9):
 
@@ -157,11 +156,11 @@ Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan ede
 
 Varmistetaan että saamme alalaitaan punaisen palkin.
 
-**Korjataan testi taas ennalleen.**
+#### Korjataan testi taas ennalleen.
 
 Painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja valitsemalla Customize voit vetää listasta palkkiin oman napin testien ajamista varten. Näin kannattaa tehdä välittömästi. Jos olet käyttänyt koneella TMC:tä, se on luonut napin (musta silmä) jo valmiiksi.
 
-Tehdään seuraavaksi testi, joka varmistaa, että kortin saldo pienee kutsuttaessa metodia <code>syoEdullisesti</code>.
+Tehdään seuraavaksi testi, joka varmistaa, että kortin saldo pienee kutsuttaessa metodia ```syoEdullisesti```.
 
 ``` java
     @Test
@@ -176,15 +175,15 @@ Tehdään seuraavaksi testi, joka varmistaa, että kortin saldo pienee kutsuttae
 
 Jälleen testi alkaa kortin luomisella. Seuraavaksi kutsutaan kortin testattavaa metodia ja viimeisenä on rivi joka varmistaa, että tulos on haluttu, eli että kortin saldo on pienentynyt edullisen lounaan hinnan verran.
 
-h3. muutama huomio
+### Muutama huomio
 
 
 * Molemmat testit ovat yksinkertaisia ja testaavat vain yhtä asiaa, tämä on suositeltava käytäntö vaikka on mahdollista laittaa yhteen testiin useitakin assert:eja
 * Testit on nimetty siten, että nimi kertoo selvästi sen mitä testi testaa
-* Kaikki testit ovat toisistaan riippumattomia, esim. kortilla maksaminen ei vaikuta kortin saldoon kuin siinä testissä missä korttimaksu tapahtuu. Molemmat testit toimivat siis kuin kaksi erillistä pientä 'main':ia. Testien järjestyksellä testikoodissa ei ole merkitystä. 
+* Kaikki testit ovat toisistaan riippumattomia, esim. kortilla maksaminen ei vaikuta kortin saldoon kuin siinä testissä missä korttimaksu tapahtuu. Molemmat testit toimivat siis kuin kaksi erillistä pientä ```main```:ia. Testien järjestyksellä testikoodissa ei ole merkitystä. 
 * Testit kannattaa ajaa mahdollisimman usein, eli aina kun teet testin (tai muutat normaalia koodia) aja testit!
 
-Tehdään muutama testi lisää
+Tehdään muutama testi lisää:
 
 ``` java
     @Test
@@ -211,7 +210,7 @@ Tehdään muutama testi lisää
 
 Ensimmäinen testeistä tarkastaa, että maukkaasti syöminen vähentää saldoa oikein. Toinen testi varmistaa, että edullista lounasta ei voi ostaa jos kortin saldo on liian pieni.
 
-h3. Testin alustustoimet
+### Testin alustustoimet
 
 Huomaamme, että testikoodissamme toistoa: kolme ensimmäistä testiä luovat kaikki samanlaisen 10 euron saldon omaavan kortin.
 
@@ -253,9 +252,10 @@ public class LyyraKorttiTest {
     }
 }
 ```
-Merkinnällä @before varustettu **setUp() suoritetaan ennen jokaista testitapausta** (eli testimetodia). Jokainen testitapaus siis aloittaa tilanteesta, jossa on luotu kortti jonka saldo on 10. 
 
-h3. Lisää testejä
+Merkinnällä ```@before``` varustettu **```setUp()``` suoritetaan ennen jokaista testitapausta** (eli testimetodia). Jokainen testitapaus siis aloittaa tilanteesta, jossa on luotu kortti jonka saldo on 10. 
+
+### Lisää testejä
 
 Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että lataus onnistuu ja toinen testaa, ettei kortin saldo kasva suuremmaksi kuin 150 euroa. 
 
@@ -273,21 +273,21 @@ Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että
     }
 ```
 
-h3. Testit ovat toisistaan riippumattomia
+### Testit ovat toisistaan riippumattomia
 
-Yllä jo mainittiin että testit ovat toisistaan riippumattomia eli molemmat testit toimivat siis kuin kaksi erillistä pientä "main" :ia. Mitä tämä oikein tarkoittaa?
+Yllä jo mainittiin että testit ovat toisistaan riippumattomia eli molemmat testit toimivat siis kuin kaksi erillistä pientä ```main``` :ia. Mitä tämä oikein tarkoittaa?
 
-LyyraKorttia testataan usealla pienellä testimetodilla joista jokaisen alussa on annotaatio @Test. Jokainen erillinen testi testaa yhtä pientä asiaa, esim. että kortin saldo vähenee lounaan hinnan verran. On tarkoituksena, että jokainen testi aloittaa "puhtaalta löydältä", eli ennen jokaista testiä luodaan alustuksen tekevässä setUp-metodissa uusi varasto.
+LyyraKorttia testataan usealla pienellä testimetodilla joista jokaisen alussa on annotaatio ```@Test```. Jokainen erillinen testi testaa yhtä pientä asiaa, esim. että kortin saldo vähenee lounaan hinnan verran. On tarkoituksena, että jokainen testi aloittaa "puhtaalta löydältä", eli ennen jokaista testiä luodaan alustuksen tekevässä ```setUp()```-metodissa uusi varasto.
 
-Jokainen testi siis alkaa tilanteesta jossa kortti on juuri luotu. Tämän jälkeen testi joko kutsuu suoraan testattavaa metodia tai ensin saa aikaan sopivan alkutilanteen  ja tämän jälkeen kutsuu testattavaa metodia (näin tapahtui testimetodissa syoEdullisestiEiVieSaldoaNegatiiviseksi, maukkaastisyömisellä saldo väheni 2 euroon jonka jälkeen testattiin ettei edullisestisyöminen vie saldoa negatiiviseksi).
+Jokainen testi siis alkaa tilanteesta jossa kortti on juuri luotu. Tämän jälkeen testi joko kutsuu suoraan testattavaa metodia tai ensin saa aikaan sopivan alkutilanteen  ja tämän jälkeen kutsuu testattavaa metodia (näin tapahtui testimetodissa ```syoEdullisestiEiVieSaldoaNegatiiviseksi```, maukkaastisyömisellä saldo väheni 2 euroon jonka jälkeen testattiin ettei edullisestisyöminen vie saldoa negatiiviseksi).
 
-h3. Onko jo testattu tarpeeksi?
+### Onko jo testattu tarpeeksi?
 
 Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi NetBeansissa on työkalu, jolla voidaan tarkastaa testien lausekattavuus, eli se mitä koodirivejä testien suorittaminen on tutkinut. Tutstumme testien lausekattavuuden mittaamiseen myöhemmin kurssin aikana.
 
 Testikattavuuden mittaus paljastaa että koodi on lähes kattavasti testattu. Ainoa testien tutkimatta jättänyt komento on tilanteessa, jossa kortille yritetään ladata negatiivinen saldo.
 
-h3. Huomioita
+### Huomioita
 
 Kortin alkusaldo on kaikissa testeissä 10. Varmempaa olisi testata myös muutamaa muuta alkusaldoa.
 
@@ -295,9 +295,9 @@ Tetestien kirjoittaminen ohjelmoinnin jälkeen raskasta ja turhauttavaa. Parempi
 
 **Kerrataan vielä testien toiminnan kannalta erittäin tärkeä asia: testiluokan nimen on päätyttävä sanaan Test**
 
-h3. Testiluokka vielä kokonaisuudessaan
+### Testiluokka vielä kokonaisuudessaan
 
-Testiluokan konstruktori sekä metodit setUpClass (suoritetaan ennen kuin testaus aloitetaan), tearDownClass (suoritetaan testauksen päätyttyä) ja tearDown (suoritetaan jokaisen testin jälkeen) on poistettu sillä testimme ei niitä tarvitse. 
+Testiluokan konstruktori sekä metodit ```setUpClass``` (suoritetaan ennen kuin testaus aloitetaan), ```tearDownClass``` (suoritetaan testauksen päätyttyä) ja ```tearDown``` (suoritetaan jokaisen testin jälkeen) on poistettu sillä testimme ei niitä tarvitse. 
 
 ``` java
 public class LyyraKorttiTest {
