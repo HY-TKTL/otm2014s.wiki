@@ -2,11 +2,15 @@
 public interface Eleleva {
     void eleleTunti();
 }
+```
 
+``` java
 public interface Lypsava {
     double lypsa();
 }
+```
 
+``` java
 public class Lehma implements Lypsava, Eleleva {
     private static final String[] NIMIA = new String[] {
         "Anu", "Arpa", "Essi", "Heluna", "Hely",
@@ -66,7 +70,9 @@ public class Lehma implements Lypsava, Eleleva {
         return nimi + " " + Math.ceil(maara) + "/" + Math.ceil(tilavuus);
     }
 }
+```
 
+``` java
 public class Lypsyrobotti {
     private Maitosailio maitosailio = null;
  
@@ -86,7 +92,9 @@ public class Lypsyrobotti {
         maitosailio.lisaaSailioon(lypsava.lypsa());
     }
 }
+```
 
+``` java
 public class Maatila implements Eleleva {
     private String omistaja;
     private Navetta navetta;
@@ -138,7 +146,9 @@ public class Maatila implements Eleleva {
         return mj;
     }
 }
+```
 
+``` java
 public class Maitosailio {
     private double tilavuus;
     private double saldo = 0;
@@ -185,7 +195,9 @@ public class Maitosailio {
         return Math.ceil(saldo) + "/" + Math.ceil(tilavuus);
     }
 }
+```
 
+``` java
 public class Navetta {
     private Maitosailio maitosailio;
     private Lypsyrobotti lypsyrobotti;
