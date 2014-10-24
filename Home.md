@@ -20,7 +20,8 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 ## Luennot
 
-| *pvm*   | *aihe* 																				 | *monisteen sivut*   |
+| pvm | aihe | monisteen sivut |
+|-----|------|-----------------|
 |  28.10. | Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
 |  4.11.  | Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
 |  11.11. | Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
@@ -34,13 +35,14 @@ Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteen
 
 Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 etukäteen tehtävää tehtävää sekä joitain paikanpäällä tehtäviä tehtäviä. Ryhmät:
 
-| *Aika*   | *Sali* | *Ohjaaja*          |
-| Ke 09-12 | B221   | Arto Vihavainen 	 |
-| Ke 14-17 | B221   | Mikko Kumara 		 |
+| Aika     | Sali   | Ohjaaja            |
+|----------|--------|--------------------|
+| Ke 09-12 | B221   | Arto Vihavainen    |
+| Ke 14-17 | B221   | Mikko Kumara       |
 | To 09-12 | B221   | Lassi Vapaakallio  |
-| To 14-17 | B221   | Joni Salmi		 |
-| Pe 09-12 | B221   | Leo Leppänen		 |
-| Pe 09-12 | BK107  | Joni Salmi		 |
+| To 14-17 | B221   | Joni Salmi         |
+| Pe 09-12 | B221   | Leo Leppänen       |
+| Pe 09-12 | BK107  | Joni Salmi         |
 
 tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
@@ -51,12 +53,12 @@ Kurssin kokonaispistemäärä on 36. Pisteistä 24 tulee kokeesta ja 12 laskarei
 Laskareiden jaossa olevasta 12:sta pisteestä puolet tulee etukäteen tehtävien tehtävien ja puolet paikanpäällä tehtävien tehtävien perusteella. Etukäteen tehtävät käsitellään laskareissa. Laskaripisteiden saaminen siis edellyttää laskareissa paikanpäällä käymistä.
 
 Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
-** 90% tehtävistä 6p  
-** 80% tehtävistä 5p  
-** 70% tehtävistä 4p
-** 60% tehtävistä 3p  
-** 40% tehtävistä 2p    
-** 25% tehtävistä 1p
+* 90% tehtävistä 6p  
+* 80% tehtävistä 5p  
+* 70% tehtävistä 4p
+* 60% tehtävistä 3p  
+* 40% tehtävistä 2p    
+* 25% tehtävistä 1p
 
 Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt kolmeen viimeiseen kotitehtävät. Kotitehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä paikanpäällä tehtävistä tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
 
