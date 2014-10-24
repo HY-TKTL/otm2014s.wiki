@@ -1,4 +1,4 @@
-Tehkää kohdealueen eli määrittelyvaiheen luokkamalli viime viikon laskarien verkkokaupasta. Verkkokaupan kuvaus [täällä](wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+Tehkää kohdealueen eli määrittelyvaiheen luokkamalli viime viikon laskarien verkkokaupasta. Verkkokaupan kuvaus [täällä](viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4).
 
 Etsikää luokkakandidaatit luennolla [viikon 3 (kalvot](../raw/master/luennot/luento3.pdf?raw=true) 16-38) esitettyä käsiteanalyysiä käyttäen, eli kerätkää tehtäväkuvauksessa esiintyvät substantiivit. Karsikaa jälkeen ylimääräiset kandidaatit, eli attribuutit, synonyymit ja muut asiaan kuulumattomat (esim. toimintaa tai käyttöliittymäelementtejä kuvaavat nimet). Miettikää tämän jälkeen luokkien yhteydet ja yhteyksien laadut.
 
