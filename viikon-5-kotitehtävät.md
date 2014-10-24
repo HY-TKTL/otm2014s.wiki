@@ -5,7 +5,7 @@ Terraariossa on monia erilaisia eliöitä. Eliöt ovat joko kasveja tai liikkuvi
 
 ##  2
 
-Ohjelmoinnin jatkokurssin viikon 2 [tehtävässä 118](wiki/Tavaroita-ja-laatikoita)
+Ohjelmoinnin jatkokurssin viikon 2 [tehtävässä 118](Tavaroita-ja-laatikoita)
 
 Oletetaan että luokkia käyttää seuraava main-metodi:
 
@@ -92,7 +92,7 @@ Tässä vaiheessa ei vielä liitetä peliin metodeja. Niiden aika tulee seuraava
 
 Ohjelmointikursseilla on tutustuttu sangen hyödylliseen luokkaan ArrayList. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
 
-Etsi [Java-API:sta](http://download.oracle.com/javase/6/docs/api/,) ArrayList-luokka.
+Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) ArrayList-luokka.
 
 Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
 
