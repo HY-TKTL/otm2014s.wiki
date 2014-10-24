@@ -1,7 +1,7 @@
 ## Tärkeät linkit
 
 * Luentokalvot: 
-[yleiset asiat](../blob/master/luennot/yleiset.pdf?raw=true) [luento1](../blob/master/luennot/luento1.pdf?raw=true) [luento2](../blob/master/luennot/luento2.pdf?raw=true) [luento3](../blob/master/luennot/luento3.pdf?raw=true) [luento4](../blob/master/luennot/luento4.pdf?raw=true) [luento5](../blob/master/luennot/luento5.pdf?raw=true) [luento6](../blob/master/luennot/luento6.pdf?raw=true)
+[yleiset asiat](../raw/master/luennot/yleiset.pdf?raw=true) [luento1](../raw/master/luennot/luento1.pdf?raw=true) [luento2](../raw/master/luennot/luento2.pdf?raw=true) [luento3](../raw/master/luennot/luento3.pdf?raw=true) [luento4](../raw/master/luennot/luento4.pdf?raw=true) [luento5](../raw/master/luennot/luento5.pdf?raw=true) [luento6](../raw/master/luennot/luento6.pdf?raw=true)
 * [luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [laskarit](wiki/Laskarit)
 
@@ -67,7 +67,7 @@ Kurssikoe alustavasti Ke 17.12. kello 17.00 saleissa A111 ja B123. Tarkista koke
 ## Kirjallisuus ja materiaali
 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (luvut 1-6)
-* Luentokalvot: [yleiset asiat](../blob/master/luennot/yleiset.pdf?raw=true) [luento1](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento1.pdf?raw=true) [luento2](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento2.pdf?raw=true) [luento3](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento3.pdf?raw=true) [luento4](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento4.pdf?raw=true) [luento5](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento5.pdf?raw=true) [luento6](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento6.pdf?raw=true)
+* Luentokalvot: [yleiset asiat](../raw/master/luennot/yleiset.pdf?raw=true) [luento1](../raw/master/luennot/luento1.pdf?raw=true) [luento2](../raw/master/luennot/luento2.pdf?raw=true) [luento3](../raw/master/luennot/luento3.pdf?raw=true) [luento4](../raw/master/luennot/luento4.pdf?raw=true) [luento5](../raw/master/luennot/luento5.pdf?raw=true) [luento6](../raw/master/luennot/luento6.pdf?raw=true)
 * [Laskarit ja niihin liittyvä lisämateriaali](wiki/Laskarit) 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
@@ -79,7 +79,7 @@ Opiskelun tukena voi käyttää esim. seuraavia kirjoja:
 
 Verkosta löytyy paljon vaihtelevatasoista UML-materiaalia, mm:
 
-* Larmanin kirjan luvut 2, 5 ja 6 [täällä](wiki/index.php?title=Articles)
+* Larmanin kirjan luvut 2, 5 ja 6 [täällä](http://www.craiglarman.com/wiki/index.php?title=Articles)
 * [Allen Holub's UML Quick Reference](http://www.holub.com/goodies/uml/) on kompakti tiivistelmä tärkeimpien UML-kaavioiden käytöstä
 * Alistair Cockburnin [käyttötapauspohja](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf)
 

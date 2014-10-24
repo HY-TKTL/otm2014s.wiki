@@ -2,7 +2,7 @@ Viikon 3 laskarit pidetään salissa B221.
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävä
 
-Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../blob/master/luennot/luento2.pdf?raw=true) kalvoihin sekä [kolmannen luennon](../blob/master/luennot/luento3.pdf?raw=true) kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli [luennon 3](../blob/master/luennot/luento3.pdf?raw=true) kalvoihin 34-54.
+Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../raw/master/luennot/luento2.pdf?raw=true) kalvoihin sekä [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli [luennon 3](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 34-54.
 
 ## 1.
 

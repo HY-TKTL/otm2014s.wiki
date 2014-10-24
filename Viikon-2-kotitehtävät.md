@@ -1,7 +1,7 @@
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävä
 
-Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](../blob/master/luennot/luento1.pdf?raw=true) 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
-[kalvot 13-33 ja 44-48](../blob/master/luennot/luento2.pdf?raw=true)
+Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](../raw/master/luennot/luento1.pdf?raw=true) 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
+[kalvot 13-33 ja 44-48](../raw/master/luennot/luento2.pdf?raw=true)
 
 ## 1
 
