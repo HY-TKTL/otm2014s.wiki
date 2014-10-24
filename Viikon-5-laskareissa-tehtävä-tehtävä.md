@@ -137,7 +137,7 @@ public class Ostoskori {
 
 Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuitenkaan copypastaa tehtävän koodia, sillä nyt tehtävässä ostoskorissa on pieniä mutta ratkaisevia eroja Ohjan ostoskoriin.
 
-Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip) 
+Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](../raw/master/koodi/TestDrivenDevelopment.zip) 
 
 **Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).)
 
@@ -229,7 +229,7 @@ Jos ostoskorissasi on mukana jotain ylimääräistä, refaktoroi koodiasi niin e
 
 ## 2 Lyyrakortin refaktorointi
 
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](https://github.com/mluukkai/OTM2013/raw/master/koodi/UnicafeDone.zip)
+Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](../raw/master/koodi/UnicafeDone.zip)
 
 Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
 
