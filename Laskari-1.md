@@ -1,4 +1,4 @@
-Ennen laskareita tee [etukäteen tehtävät tehtävät](wiki/Viikon-1-kotitehtävät).
+Ennen laskareita tee [etukäteen tehtävät tehtävät](Viikon-1-kotitehtävät).
 
 Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
