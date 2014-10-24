@@ -156,7 +156,7 @@ Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan ede
 
 Varmistetaan että saamme alalaitaan punaisen palkin.
 
-#### Korjataan testi taas ennalleen.
+#### Korjataan testi taas ennalleen
 
 Painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja valitsemalla Customize voit vetää listasta palkkiin oman napin testien ajamista varten. Näin kannattaa tehdä välittömästi. Jos olet käyttänyt koneella TMC:tä, se on luonut napin (musta silmä) jo valmiiksi.
 
