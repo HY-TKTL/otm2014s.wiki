@@ -1,8 +1,8 @@
 ## 1 Lyyrakortti ja kassapääte: testit kortille
 
-Ohjelmoinnin perusteiden viikolla [5 tehtävissä 86](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate)  toteutettiin "tyhmä" Lyyrakortti ja Kassapääte. 
+Ohjelmoinnin perusteiden viikolla [5 tehtävissä 86](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate)  toteutettiin "tyhmä" ```Lyyrakortti``` ja ```Kassapääte```. 
 
-Rahan käsittely double-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
+Rahan käsittely ```double```-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
 
 Ohjelmointiuransa aloittelevan tuttavasi vastaus seuraavassa:
 
@@ -40,7 +40,7 @@ public class LyyraKortti {
 }
 ```
 
-Kassapäätteelle on lisätty metodit jotka mahdollistavat myytyjen lounaiden määrän ja kassassa olevan rahamäärän kysymisen, toString()-metodi on poistettu:
+Kassapäätteelle on lisätty metodit jotka mahdollistavat myytyjen lounaiden määrän ja kassassa olevan rahamäärän kysymisen, ```toString()```-metodi on poistettu:
 
 
 ``` java
@@ -118,25 +118,25 @@ public class Kassapaate {
 
 ```
 
-Hae [täältä](//raw/master/koodi/Unicafe.zip) zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla. Projekti ei ole samanlainen kuin normaalisti käyttämämme NetBeans-projektit vaan ns. Maven-projekti. Voit toimia kuitenkin täysin samaan tapaan kuin olet aina käyttänyt NetBeansia. Ensimmäisellä suorituskerroilla ohjelman suorituskerroilla ohjelman suorittamiseen menee hieman normaalia kauemmin. 
+Hae [täältä](.../raw/master/koodi/Unicafe.zip) zip-pakattu projekti, jossa ```Lyyrakortti``` ja ```Kassapääte``` ovat valmiina. Pura paketti ja avaa projekti NetBeansilla. Projekti ei ole samanlainen kuin normaalisti käyttämämme NetBeans-projektit vaan ns. Maven-projekti. Voit toimia kuitenkin täysin samaan tapaan kuin olet aina käyttänyt NetBeansia. Ensimmäisellä suorituskerroilla ohjelman suorituskerroilla ohjelman suorittamiseen menee hieman normaalia kauemmin. 
 
 Testien suorittaminen onnistuu valitsemalla Run ja Test project tai painamalla Alt+F6. JUnit-ohjeessa neuvottiin myös miten saat lisättyä oman testiensuoritusnapin. 
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento <code>mvn test</code>
+Tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento ```mvn test```.
 
 Huom: NB:n oikeaan reunaan tulee ilmoitus "unpacking central repository". Klikkaa ilmoitusta ja lopeta toimenpide.
 
 Tehdään JUnit-testit ensin Lyyrakortille.
 
-*Tee valmiiseen testiluokkaan LyyraKorttiTest* testit jotka testaavat ainakin seuraavia asioita:
-* luodulla kortilla on konstruktorin parametrina määritelty saldo
-* rahan lataaminen kasvattaa saldoa oikein
-* rahan ottaminen toimii:
-** saldo vähenee oikein jos rahaa on tarpeeksi
-** saldo ei muutu jos rahaa ei ole tarpeeksi
-** metodi palauttaa true jos rahat riittivät ja muuten false
+Tee valmiiseen testiluokkaan LyyraKorttiTest* testit jotka testaavat ainakin seuraavia asioita:
+* Luodulla kortilla on konstruktorin parametrina määritelty saldo
+* Tahan lataaminen kasvattaa saldoa oikein
+* Rahan ottaminen toimii:
+    - Saldo vähenee oikein jos rahaa on tarpeeksi
+    - Saldo ei muutu jos rahaa ei ole tarpeeksi
+    - Metodi palauttaa true jos rahat riittivät ja muuten false
 
-**HUOM:** jos törmäät outoihin ongelmiin koodin tai testien toimivuuden suhteen, paina vasara+harja-symbolia (clean and build)
+**HUOM:** Jos törmäät outoihin ongelmiin koodin tai testien toimivuuden suhteen, paina vasara+harja-symbolia (clean and build)
 
 ## 2 Testauskattavuus
 
@@ -146,7 +146,7 @@ Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http:/
 
 Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento <code>mvn cobertura:cobertura</code>
+tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento ```mvn cobertura:cobertura```.
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/site/cobertura/index.html__ 
 
@@ -158,9 +158,9 @@ Pelkkä koodirivien kattaminen testeillä ei riitä.
 
 On mahdollista kirjoittaa testejä jotka "koskevat" kaikkia koodirivejä mutta eivät testaa oikein mitän järkevää. Pelkän suuren kattavuuden tavoittelun lisäksi on siis tärkeä muistaa testata:
 
-* normaali toimina
-* poikkeuksellinen toiminta
-* virhetilanteet
+* Normaali toimina
+* Poikkeuksellinen toiminta
+* Virhetilanteet
 
 Erityinen huomio kannattaa kiinnittää ns. raja-arvoihin:
 
@@ -170,21 +170,21 @@ Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraa
 
 Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksessa on kyse:
 
-bq. Mutation testing is conceptually quite simple. Faults (or mutations) are automatically seeded into your code, then your tests are run. If your tests fail then the mutation is killed, if your tests pass then the mutation lived.
-
-bq. The quality of your tests can be gauged from the percentage of mutations killed.
-
-bq. To put it another way - PIT runs your unit tests against automatically modified versions of your application code. When the application code changes, it should produce different results and cause the unit tests to fail. If a unit test does not fail in this situation, it may indicate an issue with the test suite. 
+> Mutation testing is conceptually quite simple. Faults (or mutations) are automatically seeded into your code, then your tests are run. If your tests fail then the mutation is killed, if your tests pass then the mutation lived.
+>
+> The quality of your tests can be gauged from the percentage of mutations killed.
+>
+> To put it another way - PIT runs your unit tests against automatically modified versions of your application code. When the application code changes, it should produce different results and cause the unit tests to fail. If a unit test does not fail in this situation, it may indicate an issue with the test suite. 
 
 Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/pit__
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komennot <code> mvn test</code> ja <code>mvn org.pitest:pitest-maven:mutationCoverage</code>
+tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komennot ```mvn test``` ja ```mvn org.pitest:pitest-maven:mutationCoverage```
 
-Edellinen onnistuu myös yhdellä komennolla <code>mvn test org.pitest:pitest-maven:mutationCoverage</code>
+Edellinen onnistuu myös yhdellä komennolla ```mvn test org.pitest:pitest-maven:mutationCoverage```
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikaleima/index.html__. Aikaleima on numerosarja joka kertoo suoritushetken, tyyliin 201311181742 (testi ajettu 18.11.2013 klo 1742). Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/pit-reports/aikaleima/index.html__. Kun ajat mutaatiotestit uudelleen, muista avat oikea raportti!
 
-Voit poistaa vanhat raportit painamalla vasara+harja-symbolia (clean and build) tai komentoriviltä komennolla <code>mvn clean</code>
+Voit poistaa vanhat raportit painamalla vasara+harja-symbolia (clean and build) tai komentoriviltä komennolla ```mvn clean```
 
 Raportista näet mitkä mutantit jäävät henkiin. 
 
@@ -194,21 +194,21 @@ Raportista näet mitkä mutantit jäävät henkiin.
 
 Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
-*Tee testiluokka KassapaateTest&nbsp; ja tee testit jotka testaavat ainakin seuraavia asioita:*
-* luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
-* käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
-** jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
-** jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
-** jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
-* _seuraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
-* korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
-** jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
-** jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
-** jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
-** kassassa oleva rahamäärä ei muutu kortilla ostettaessa
-* kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
+Tee testiluokka ```KassapaateTest``` ja tee testit jotka testaavat ainakin seuraavia asioita:
+* Luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
+* Käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
+    - Jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
+    - Jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
+    - Jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
+* _Suraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
+* Korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
+    - Jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
+    - Jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
+    - Jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
+    - Kassassa oleva rahamäärä ei muutu kortilla ostettaessa
+* Kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
-Huomaat että kassapääte sisältää melkoisen määrän "copypastea".&nbsp; Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
+Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
 
 ## 5
 

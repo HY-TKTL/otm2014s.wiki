@@ -4,17 +4,17 @@ Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekem
 
 ## 1 
 
-* tutustu [JUnit-ohjeeseen](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
-* lukiessasi tee testit myös itse
-* lisää lopuksi lyyrakortille seuraavat testit:
-** maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
-** negatiivisen summan lataaminen ei muuta kortin saldoa
-** kortilla pystyy ostamaan edullisen lounaan kun kortilla rahaa vain edullisen lounaan verran (eli 2.5e)
-** kortilla pystyy ostamaan maukkaan lounaan kun kortilla rahaa vain maukkaan lounaan verran (eli 4e)
+* Tutustu [JUnit-ohjeeseen](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
+* Lukiessasi tee testit myös itse
+* Lisää lopuksi lyyrakortille seuraavat testit:
+    - Maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
+    - Negatiivisen summan lataaminen ei muuta kortin saldoa
+    - Kortilla pystyy ostamaan edullisen lounaan kun kortilla rahaa vain edullisen lounaan verran (eli 2.5e)
+    - Kortilla pystyy ostamaan maukkaan lounaan kun kortilla rahaa vain maukkaan lounaan verran (eli 4e)
 
-**HUOM1** on suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
+**HUOM1** On suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
 
-**HUOM2** on Kirjoita assertEquals-komennot aina siten, että ensimmäisenä parametrina on odotettu tulos ja toisena parametrina testatun metodin antama tulos.
+**HUOM2** On Kirjoita assertEquals-komennot aina siten, että ensimmäisenä parametrina on odotettu tulos ja toisena parametrina testatun metodin antama tulos.
 
 ## 2
 
@@ -63,24 +63,24 @@ public class YlhaaltaRajoitettuLaskuri {
 ```
 
 Tee laskurille seuraavat testit:
-* luodun laskurin alkuarvo on 0
-* kun laskuri etenee kerran, sen arvo on 1
-* kun laskuri etenee kaksi kertaa, sen arvo on 2
-* jos laskurin yläraja on n ja laskuri etenee n kertaa, on laskurin arvo n
-** korvaa testeissä n jollain konkreettisella arvolla, esim. 4
-* jos laskurin yläraja on n ja laskuri etenee n+1 kertaa, on laskurin arvo 0
-* jos laskurin yläraja on n ja laskuri etenee n+2 kertaa, on laskurin arvo 1
-* metodi asetaArvo asettaa laskurin arvon oikein jos parametrin arvo on välillä 0 - laskurin yläraja
-* metodi asetaArvo ei tee mitään jos parametrin arvo ei ole välillä 0 - laskurin yläraja
-* toString tuottaa etunollan jos laskurin arvo on alle 10
-* toString ei tuota etunollaa jos laskurin arvo on vähintään 10
+* Luodun laskurin alkuarvo on 0
+* Kun laskuri etenee kerran, sen arvo on 1
+* Kun laskuri etenee kaksi kertaa, sen arvo on 2
+* Jos laskurin yläraja on n ja laskuri etenee n kertaa, on laskurin arvo n
+    - Korvaa testeissä n jollain konkreettisella arvolla, esim. 4
+* Jos laskurin yläraja on n ja laskuri etenee n+1 kertaa, on laskurin arvo 0
+* Jos laskurin yläraja on n ja laskuri etenee n+2 kertaa, on laskurin arvo 1
+* Metodi ```asetaArvo``` asettaa laskurin arvon oikein jos parametrin arvo on välillä 0 - laskurin yläraja
+* Metodi ```asetaArvo``` ei tee mitään jos parametrin arvo ei ole välillä 0 - laskurin yläraja
+* ```toString``` tuottaa etunollan jos laskurin arvo on alle 10
+* ```toString``` ei tuota etunollaa jos laskurin arvo on vähintään 10
 
-**HUOM** on suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
+**HUOM** On suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
 
 ## 3
 
-* tutustu [debuggeriohjeeseen](wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
-* lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
+* Tutustu [debuggeriohjeeseen](wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
+* Lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
 ## 4
 
@@ -157,7 +157,7 @@ public class Lukutilasto {
     }
 }
 ```
-**Huom:** double-tyyppisiä lukuja vertaillessa tulee assertEquals-komennosta käyttää kolmeparametrista versiota:
+**Huom:** ```double```-tyyppisiä lukuja vertaillessa tulee ```assertEquals```-komennosta käyttää kolmeparametrista versiota:
 
 ``` java
 public void testi() {
@@ -167,4 +167,4 @@ public void testi() {
     assertEquals(odotettu, tulos, 0.001);
 }
 ```
-Kolmantena parametrina assertEquals-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
+Kolmantena parametrina ```assertEquals```-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.

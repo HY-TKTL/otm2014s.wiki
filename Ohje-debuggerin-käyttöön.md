@@ -26,13 +26,14 @@ public class Main {
 Paina ensimmäisen koodirivin rivinumeroa. Rivin pitäisi värjääntyä punaiseksi.
 
 Riveille on nyt asetettu breakpoint eli pysähtymispiste. Kun ohjelmaa aletaan suorittaa debuggerilla, pysähtyy ohjelman suoritus rivin kohdalle.
-debuggerin käynnistys
+
+#### Debuggerin käynnistys
 
 Klikkaa projektinäkymästä (vasemmalta) ohjelmatiedoston nimeä hiiren oikealla napilla ja valitse debug file. Debuggeri käynnistyy myös vihreän napin oikeanpuoleisesta napista jos projekti on valittuna main projektiksi.
 
 Debuggeri käynnistyy ja ruudulla pitäisi näyttää seuraavalta:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug1.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug1.png)
 
 Breakpointattu rivi on värjääntynyt vihreäksi. Ohjelman suoritus on pysähtynyt vihreän rivin kohdalle ja seuraavana suoritusvuorossa olevana komentona on rivillä oleva komento.
 
@@ -44,7 +45,7 @@ Pysähtynyttä ohjelmaa voi suorittaa yksi komento kerrallaan yläpalkista valit
 
 Suorita ohjelmaa kolme askelta. Katso jokaisen askeleen jälkeen variables-välilehteä. Askelten jälkeen tilanne on seuraava:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug2.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug2.png)
 
 Eli ohjelmalla on kolme muuttujaa, kaikkien tyyppinä int ja on suoritusvuorossa tulostuskomento.
 
@@ -62,7 +63,7 @@ Output saattaa myös "hävitä". Saat sen takaisin valitsemalla yläpalkista Win
 
 Hävitä variables ja output ja palauta ne näkyviin.
 
-### Taulukon ja Scanner:in sisältävä ohjelma
+### Taulukon ja ```Scanner```in sisältävä ohjelma
 
 Muuta ohjelmasi seuraavaksi:
 
@@ -93,23 +94,23 @@ public class Main {
 }
 ```
 
-### scannerin syötteen lukeminen debugatessa
+### Scannerin syötteen lukeminen debugatessa
 
-Laita breakpoint for:in kohdalle. Käynnistä debuggaus.
+Laita breakpoint ```for```:in kohdalle. Käynnistä debuggaus.
 
 Huomaat että debuggeri "jumiutuu", variables-välilehdelle ei tule mitään ja vihreällä merkattua riviä ei näy.
 
 Ohjelma on pysähtynyt odottamaan käyttäjän syötettä.
 
-Mene output-välilehdelle ja anna syöte. Huomaat että debuggeri normalisoituu ja suoritus etenee for:in alkuun.
+Mene output-välilehdelle ja anna syöte. Huomaat että debuggeri normalisoituu ja suoritus etenee ```for```:in alkuun.
 
 ### taulukon läpikäynti
 
-Mene Step Over:illa yksi askel eteenpäin. Huomaat muuttujan i ilmestyneen variables-välilehdelle.
+Mene Step Over:illa yksi askel eteenpäin. Huomaat muuttujan ```i``` ilmestyneen variables-välilehdelle.
 
 Laajenna taulukko klikkaamalla taulukkomuuttujan luvut vasemmalla puolella olevaa rastia. Näkymä on seuraava:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug3.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug3.png)
 
 Kuvassa taulukon alkiot eivät näy "lokerojärjestyksessä". Jos itselläsi on sama ongelma, klikkaa välilehden yläreunasta name niin saat taulukon järjestymään lokerojärjestykseen.
 
@@ -186,12 +187,12 @@ Huomaat että ohjelma suorittaa metodin yhtenä askeleena.
 
 Jos halutaan tarkastella myös mitä metodin sisällä tapahtuu, on vaihtoehtoja kaksi.
 
-* Jos metodikutsun kohdalla painetaan Step Into (yluäpalkista Debug > Step Into tai näppäin F7 tai työkalurivin symbooli jossa suora nuoli alaspäin) ottaa debuggeri askeleen joka vie metodin sisällä
+* Jos metodikutsun kohdalla painetaan Step Into (yläpalkista Debug > Step Into tai näppäin F7 tai työkalurivin symbooli jossa suora nuoli alaspäin) ottaa debuggeri askeleen joka vie metodin sisällä
 * Jos metodin sisälle on laitettu breakpoint, pysähtyy ohjelma sinne vaikka käytettäisiin Step over:ia
 
 Huomioi miten variables-välilehden näkymä muuttuu kun siirrytään metodin sisälle. Metodin sisällähän ei nähdä pääohjelman muuttujia vaan ainoastaan metodin sisäiset muuttujat ja parametrina välitetyt muuttujat:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug4.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug4.png)
 
 ## Olioita sisältävän ohjelman debuggaaminen
 
@@ -216,38 +217,37 @@ public class Main {
 
 ## Olio variables-välilehdellä
 
-Laita main:in ensimmäiselle riville breakpoint ja lähde askeltamaan ohjelmaa Step over:illa (F8).
+Laita ```main```:in ensimmäiselle riville breakpoint ja lähde askeltamaan ohjelmaa Step over:illa (F8).
 
 Huomaat että oliomuuttujat ilmestyvät variables-välilehdelle. Klikkaa muuttujien vasemmalla puolella olevia rasteja niin näet olion sisälle. Huomaa, että molempien korttien sisälle on talletettu myös lounaiden hinnat.
 
 Huomaat että olioiden silllä oleva muuttuja arvo vaihtaa arvoaan.
 
-Tee _Step Into (F7) jonkun metodikutsun kohdalla. Näin pääset "olion sisälle". Seuraavassa näkymä kun on F7 painettu metodikutsun teronKortti.lataaRahaa(125) yhteydessä:
+Tee _Step Into (F7) jonkun metodikutsun kohdalla. Näin pääset "olion sisälle". Seuraavassa näkymä kun on F7 painettu metodikutsun ```teronKortti.lataaRahaa(125)``` yhteydessä:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug5.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug5.png)
 
 Kuvassa on painettu muttuujan this (eli olion viite itseensä) vasemmalta puolelta plussaa ja näin on saatu näkyviin olion sisäisten muuttujien arvot. Olio siis näkee ainoastaan sisäiset muuttujansa ja mahdolliset metodin parametrit. Etene askel kerrallaan ja seuraa tilanteen kehittymistä.
 
-### useita breakpointeja ja suorituksen jatkaminen
+### Useita breakpointeja ja suorituksen jatkaminen
 
 Aina ei ole mielekästä edetä debuggerilla askel kerrallaan naputtamalla F7 tai F8 näppäintä. 
 Tällöin voidaan asettaa breakpoint useaan eri kohtaan koodia:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug6.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug6.png)
 
 Aloitettaessa ohjelma pysähtyy normaaliin tapaan ensimmäiseen breakpointiin. Siinä vaiheessa kun askellusta ei tästä breakpointista haluta jatkaa voidaan antaa ohjelman jatkaa seuraavaan breakpointiin asti. Tämä tapahtuu yläpalkista komennolla Debug > Continue tai painamalla (PC:ssä) F5 tai painamalla vihreää ympyrää jonka sisällä on pieni valkea nuoli.
 
 Askellusta voidaan jälleen jatkaa toisesta breakpointista.
 
-### debuggauksen lopeuts
+### Debuggauksen lopetus
 
 Painamalla punaista neliöä saadaan käynnissä oleva debuggaussessio lopetettua.
 
 ## Testin suorituksen debuggaus
 
-Yksittäiset testit ovat Javaa siinä missä esim. main, joten niiden debuggaus onnistuu myös.
+Yksittäiset testit ovat Javaa siinä missä esim. ```main```, joten niiden debuggaus onnistuu myös.
 
 Debuggaus tapahtuu laittamalla haluttuun kohtaan testiä breakpoint ja käynnistämällä debuggaus klikkaamalla projektinäkymästä (vasemmalta) testin nimeä hiiren oikealla napilla ja valitse debug test file.
 
 Testin debuggaus etenee täsmälleen samalla tavalla kuin normaalin ohjelman eteneminen.
-

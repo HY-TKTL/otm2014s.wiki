@@ -36,7 +36,7 @@ Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta
 
 Kuvaa edellisen tehtävän ohjelman rakenne luokkakaaviona.
 
-Huom: oliolla olevan HashMap:in voi ajatella luokkakaavion suhteen olevan samanlainen kuin ArrayList, eli sitä ei kannattane luokkakaavioon merkitä omana luokkanaan. 
+Huom: Oliolla olevan HashMap:in voi ajatella luokkakaavion suhteen olevan samanlainen kuin ArrayList, eli sitä ei kannattane luokkakaavioon merkitä omana luokkanaan. 
 
 Kaikkia Komennon periviä luokkia ei kaavioon kannata merkitä.
 

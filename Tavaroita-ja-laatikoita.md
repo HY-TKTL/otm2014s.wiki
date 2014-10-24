@@ -2,7 +2,9 @@
 public interface Talletettava {
     double paino();
 }
+```
 
+``` java
 public class CDLevy implements Talletettava {
  
     private String artisti;
@@ -20,10 +22,13 @@ public class CDLevy implements Talletettava {
     }
  
     public String toString() {
-        return this.artisti+": "+this.nimi+" ("+this.vuosiluku+")(;
+        return this.artisti+": "+this.nimi+" ("+this.vuosiluku+")";
     }
  
 }
+```
+
+``` java
 public class Kirja implements Talletettava {
  
     private double paino;
@@ -45,7 +50,9 @@ public class Kirja implements Talletettava {
     }
  
 }
+```
 
+``` java
 import java.util.ArrayList;
  
 public class Laatikko implements Talletettava {

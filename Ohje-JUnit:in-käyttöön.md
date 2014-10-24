@@ -50,15 +50,15 @@ Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.h
 
 Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png)
 
 Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
-Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan new > other > Unit Tests > JUnit test > next. Annetaan testiluokalle nimi, esim. LyyraKorttiTest (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio JUnit 4.x
+Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan new > other > Unit Tests > JUnit test > next. Annetaan testiluokalle nimi, esim. ```LyyraKorttiTest``` (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio JUnit 4.x
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png)
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
@@ -113,9 +113,9 @@ public class LyyraKorttiTest {
 } 
 ```
 
-Kyseessä on testi joka ei testaa mitään. Ajetaan kuitenkin testi valitsemalla Run > Test project (tai alt F6). Jotain tapahtuu ja NetBeansin alareunaan tulee joko vihreä palkki joka ilmaisee että kaikki testit menevät läpi. Jos palkki ei ole näkyvissä , saat sen esiin valitsemalla NB:n window-valikosta output ja test results.
+Kyseessä on testi joka ei testaa mitään. Ajetaan kuitenkin testi valitsemalla Run > Test project (tai alt F6). Jotain tapahtuu ja NetBeansin alareunaan tulee joko vihreä palkki joka ilmaisee että kaikki testit menevät läpi. Jos palkki ei ole näkyvissä, saat sen esiin valitsemalla NB:n window-valikosta output ja test results.
 
-Kirjoitetaan ensimmäinen oikea testi. Testit ovat testiluokan sisällä olevia metodeja, joiden yläpuolella/edessä on annotaatio eli merkintä @Test. Metodien paluuarvon tyyppi on yleensä void. Tehdään testi, eli kirjoitetaan seuraava koodinpätkä hello():n alapuolelle:
+Kirjoitetaan ensimmäinen oikea testi. Testit ovat testiluokan sisällä olevia metodeja, joiden yläpuolella/edessä on annotaatio eli merkintä ```@Test```. Metodien paluuarvon tyyppi on yleensä ```void```. Tehdään testi, eli kirjoitetaan seuraava koodinpätkä ```hello()```:n alapuolelle:
 
 ``` java
     @Test
@@ -128,9 +128,9 @@ Kirjoitetaan ensimmäinen oikea testi. Testit ovat testiluokan sisällä olevia 
     }
 ```
 
-Ensimmäinen rivi luo kortin jonka saldoksi tulee 10 euroa. Testin on tarkoitus varmistaa, että konstruktorin parametrina oleva luku menee kortin alkusaldoksi. Tämä varmistetaan selvittämällä kortin saldo. Kortin saldo selviää kortin toString-metodin muodostamasta merkkijonoesitysestä. Testin toinen rivi kutsuu toStringia ja ottaa merkkijonoesityksen talteen muuttujaan `vastaus`. Viimeinen rivi tarkastaa onko vastaus sama kuin odotettu tulos, eli "Kortilla on rahaa 10.0 euroa".
+Ensimmäinen rivi luo kortin jonka saldoksi tulee 10 euroa. Testin on tarkoitus varmistaa, että konstruktorin parametrina oleva luku menee kortin alkusaldoksi. Tämä varmistetaan selvittämällä kortin saldo. Kortin saldo selviää kortin ```toString```-metodin muodostamasta merkkijonoesitysestä. Testin toinen rivi kutsuu ```toString```ia ja ottaa merkkijonoesityksen talteen muuttujaan ```vastaus```. Viimeinen rivi tarkastaa onko vastaus sama kuin odotettu tulos, eli "Kortilla on rahaa 10.0 euroa".
 
-Tarkastus tapahtuu JUnitissa paljon käytettyä assert- eli väittämäkomentoa käyttäen. Komento testaa onko sille ensimmäisenä parametrina annettu odotettu tulos sama kuin toisena parametrina oleva testissä saatu tulos.
+Tarkastus tapahtuu JUnitissa paljon käytettyä ```assert```- eli väittämäkomentoa käyttäen. Komento testaa onko sille ensimmäisenä parametrina annettu odotettu tulos sama kuin toisena parametrina oleva testissä saatu tulos.
 
 Seuraavaksi ajetaan testi (Run > Test project tai alt F6) ja toivotaan että testi menee läpi.
 
@@ -142,9 +142,9 @@ Seuraavaksi ajetaan testi (Run > Test project tai alt F6) ja toivotaan että tes
     }
 ```
 
-Eli metodikutsun palauttamaa arvoa ei oteta erikseen talteen muuttujaan vaan sitä kutsutaan suoraan assertEquals-vertailun sisällä. Käy niin, että ennen kuin varsinainen vertailu suoritetaan, tehdään metodikutsu ja vertailtavaksi tulee metodin palauttama arvo.
+Eli metodikutsun palauttamaa arvoa ei oteta erikseen talteen muuttujaan vaan sitä kutsutaan suoraan ```assertEquals```-vertailun sisällä. Käy niin, että ennen kuin varsinainen vertailu suoritetaan, tehdään metodikutsu ja vertailtavaksi tulee metodin palauttama arvo.
 
-Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan edellistä testiä siten että se ei mene läpi (assertEqualsissa väitetään että saldo olisi 9):
+Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan edellistä testiä siten että se ei mene läpi (```assertEquals```issa väitetään että saldo olisi 9):
 
 ``` java
     @Test

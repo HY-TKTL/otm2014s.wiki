@@ -6,7 +6,7 @@ Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../blob
 
 ## 1.
 
-Monopoli ks. esim. "wiki/Monopoli_(peli) on varmasti kaikkien tuntema lautapeli. Tehdään alustava luokkakaavio, joka kuvaa peliä. Kaaviota tarkennetaan ehkä myöhemmin. Tässä vaiheessa kyseessä voisi olla oikeastaan minkä tahansa nopalla pelattavan lautapelin karkean tason luokkakaavio. Oikeassa monopolissahan on rahaa, taloja, hotelleja ym, mutta unohdetaan ne nyt. 
+Monopoli ks. esim. [wikipedia](http://fi.wikipedia.org/wiki/Monopoli_%28peli%29) on varmasti kaikkien tuntema lautapeli. Tehdään alustava luokkakaavio, joka kuvaa peliä. Kaaviota tarkennetaan ehkä myöhemmin. Tässä vaiheessa kyseessä voisi olla oikeastaan minkä tahansa nopalla pelattavan lautapelin karkean tason luokkakaavio. Oikeassa monopolissahan on rahaa, taloja, hotelleja ym, mutta unohdetaan ne nyt. 
 
 Pelin kuvaus siinä tarkkuudessa, mikä meitä nyt kiinnostaa, on seuraavassa:
 
@@ -45,8 +45,9 @@ public class Kioski {
         return uusiKortti;
     }       
 }
+```
 
-
+``` java
 public class Matkakortti {
     String omistaja;
     double arvo;
@@ -68,8 +69,9 @@ public class Matkakortti {
         pvm = p;
     }    
 }
+```
 
-
+``` java
 public class Lataajalaite {
     public void lataaArvoa(Matkakortti k, double a) {
         k.kasvataArvoa(a);
@@ -79,9 +81,9 @@ public class Lataajalaite {
         k.uusiAika(pvm, kk);
     }
 }
+```
 
-
-
+``` java
 public class Lukijalaite {
     private double RATIKKA = 1.5;
     private double HKL = 2.1;
@@ -99,7 +101,9 @@ public class Lukijalaite {
         return true;
     }     
 }
+```
 
+``` java
 public class HKLLaitehallinto { 
         ArrayList<Lataajalaite> lataajat = new ArrayList();
         ArrayList<Lukijalaite> lukijat = new ArrayList();
@@ -108,7 +112,9 @@ public class HKLLaitehallinto {
 
         lisaaLukija(Lukijalaite lukija){ lukijat.add(lukija); }
 }
+```
 
+``` java
 public class Main {
     public static void main(String[] args) {
         HKLLaitehallinto laitehallinto = new HKLLaitehallinto();
@@ -139,7 +145,6 @@ Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aika
 [Viime viikon laskareissa](wiki/viikon-2-kotiteht%C3%A4v%C3%A4t) teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä “Tavara, Matkalaukku ja Lastiruuma”. Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
 
 ``` java
-
 public class Main {
     public static void main(String[] args) {
         Tavara kirja = new Tavara("Aapiskukko", 2);

@@ -32,10 +32,12 @@ public class Kello {
      
     public String toString() {
         // palauttaa kellon merkkijonoesityksen
-        return tunnit.toString() + )["] + minuutit.toString() + ":" + sekunnit.toString();
+        return tunnit.toString() + ":" + minuutit.toString() + ":" + sekunnit.toString();
     }
 }
+```
 
+``` java
 public class YlhaaltaRajoitettuLaskuri {
     private int arvo;
     private int ylaraja;
@@ -75,6 +77,7 @@ public class YlhaaltaRajoitettuLaskuri {
     }
 }
 ```
+
 Huom! Tässä ja seuraavassa tehtävässä sinun ei tarvitse (eikä oikeastaan pidäkään) vielä tietää mitään UMLstä tai mistään muustakaan kuvaustekniikasta. Piirrä vain kuva, joka mielestäsi kuvastaa kelloa. Piirrokset palautetaan laskuharjoitustilaisuudessa, kirjoita piirrokseen myös opiskelijanumerosi!
 
 ## 2
@@ -97,7 +100,9 @@ public class Kioski {
         return uusiKortti;
     }       
 }
+```
 
+``` java
 public class Matkakortti {
     private String omistaja;
     private double arvo;
@@ -125,7 +130,9 @@ public class Matkakortti {
         pvm = p;
     }    
 }
+```
 
+``` java
 public class Lataajalaite {
     public void lataaArvoa(Matkakortti k, double ladattavaArvo) {
         k.kasvataArvoa(ladattavaArvo);
@@ -135,9 +142,9 @@ public class Lataajalaite {
         k.uusiAika(pvm, kk);
     }
 }
+```
 
-
-
+``` java
 public class Lukijalaite {
     private double RATIKKA = 1.5;
     private double HKL = 2.1;
@@ -155,7 +162,9 @@ public class Lukijalaite {
         return true;
     }     
 }
+```
 
+``` java
 public class Main {
     public static void main(String[] args) {
         Lataajalaite rautatietori = new Lataajalaite();

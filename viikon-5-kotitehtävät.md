@@ -5,7 +5,7 @@ Terraariossa on monia erilaisia eliöitä. Eliöt ovat joko kasveja tai liikkuvi
 
 ##  2
 
- Ohjelmoinnin jatkokurssin viikon 2 [tehtävässä 118](wiki/Tavaroita-ja-laatikoita)
+Ohjelmoinnin jatkokurssin viikon 2 [tehtävässä 118](wiki/Tavaroita-ja-laatikoita)
 
 Oletetaan että luokkia käyttää seuraava main-metodi:
 
@@ -108,8 +108,8 @@ Ohjelmoinnin jatkokurssin [viikolla 3](https://www.cs.helsinki.fi/group/java/s20
 
 Ohjelmoinnin jatkokurssilla myös HashMap:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
 
-* mitä mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
-* mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
-** erityisen kiinnostava näistä on TreeMap, miten se eroaa HashMap:ista
+* Mitä mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
+* Mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
+    - Erityisen kiinnostava näistä on TreeMap, miten se eroaa HashMap:ista
 
 Tee myös HashMapin suhteista rajapintoihin ja muihin luokkiin luokkakaavio.

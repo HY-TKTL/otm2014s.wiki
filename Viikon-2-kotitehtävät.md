@@ -1,5 +1,3 @@
-Viikon 2 laskarit pidetään salissa B221.
-
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävä
 
 Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](../blob/master/luennot/luento1.pdf?raw=true) 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
@@ -21,8 +19,7 @@ Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoit
 
 ## 3
 
-Mallinna Ohjelmoinnin perusteiden tehtävän 89 Kello Java-koodi luokkakaaviona. Kellon koodi löytyy
-[viime viikon laskareista](wiki/viikon-1-kotiteht%C3%A4v%C3%A4t)
+Mallinna Ohjelmoinnin perusteiden tehtävän 89 Kello Java-koodi luokkakaaviona. Kellon koodi löytyy [viime viikon laskareista](wiki/viikon-1-kotiteht%C3%A4v%C3%A4t)
 
 Tee luokkakaavio tarkasti (merkitse kaikki metodit ja attribuutit). Jatkossa riittää että luokkakaavioon merkataan kulloisenkin käyttötilanteen suhteen tärkeimmät metodit/attribuutit. Yleensä ei merkata kuin korkeintaan julkiset metodit ja attribuutit, ei aina niitäkään.
 

@@ -4,7 +4,7 @@ Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohje
 
 Kuten toissaviikon [esimerkkivastauksesta](wiki/olutkaupan-luokkakaavio) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
 
 Luokka Tuote on hyvin suoraviivainen. Tuotteesta tiedetään nimi, hinta ja varastosaldo:
 
@@ -139,16 +139,15 @@ Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuit
 
 Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip) 
 
-
-**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** [(JUnit-ohjeita täällä](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).)
+**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).)
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
-tee siis testi joka testaa ylläolevan. Kun testi on valmis, ohjelmoi ostoskoria sen verran että testi menee läpi
+Tee siis testi joka testaa ylläolevan. Kun testi on valmis, ohjelmoi ostoskoria sen verran että testi menee läpi.
 
 *2. Yhden tuotteen lisäämisen jälkeen ostoskorissa on 1 tuote.*
 
-huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
+Huom: Joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 ``` java
     @Test
@@ -165,7 +164,7 @@ huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuotetta** vaan luomansa Ostos-olion joka "tietää" mistä tuotteesta on kysymys.
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp)
 
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
@@ -179,7 +178,7 @@ Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuo
 
 *8. Yhden tuotteen lisäämisen jälkeen ostoskori sisältää yhden ostoksen*
 
-tässä testataan ostoskorin metodia ostokset():
+Tässä testataan ostoskorin metodia ostokset():
 
 ``` java
     @Test
@@ -211,16 +210,16 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
 
 *11. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää yhden ostoksen*
 
-eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
+Eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
 
-[Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp)
 
 ```
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*
 
 *13. Jos koriin on lisätty tuote ja sama tuote poistetaan, on kori tämän jälkeen tyhjä*
 
-tyhjä kori tarkoittanee että tuotteita ei ole, korin hinta on nolla ja ostoksien listan pituus nolla
+Tyhjä kori tarkoittanee että tuotteita ei ole, korin hinta on nolla ja ostoksien listan pituus nolla
 
 *14. jos korissa on kaksi samaa tuotetta ja toinen näistä poistetaan, jää koriin ostos jossa on tuotetta 1 kpl*
 
