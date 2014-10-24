@@ -22,11 +22,11 @@ HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, äl�
 
 ## 3
 
-Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli (Numerotiedustelu)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/#133numerotiedustelu.] Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkki"-tyylisesti. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne jossa on oma if-haara jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
+Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli [Numerotiedustelu](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko9/#133numerotiedustelu.) Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkki"-tyylisesti. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne jossa on oma if-haara jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta esillisestä komennosta abstraktin luokan Komento aliluokkia. 
 
-(Täältä)[https://github.com/mluukkai/OTM2013../blob/master/koodi/Numerotiedustelu.zip?raw=true] löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
+[Täältä](https://github.com/mluukkai/OTM2013../blob/master/koodi/Numerotiedustelu.zip?raw=true) löydät numerotiedustelusta version, jossa komentotulkki on toteutettu olio-orientoituneesti.
 
 Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta ja toimintaperiaatetta ei välttämättä ole aluksi ihan helppo ymmärtää.
 
@@ -96,6 +96,6 @@ Etsi omista ohjelmoinnin perusteiden ja ohjelmoinnin jatkokurssin laskarivastauk
 
 ## 8
 
-*Anna kurssipalautetta* osoitteessa (http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)[http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta]
+*Anna kurssipalautetta* osoitteessa [http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
 
 Haluamme paljon palautetta: mikä toimi, mikä ei, mitä käsiteltiin liikaa mitä liian vähän, jne.

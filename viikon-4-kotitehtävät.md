@@ -109,7 +109,7 @@ Takaisinmallinna tehtävän 2 koodi sekvenssikaaviona. Sekvenssikaavio piirretä
 
 ## 5
 
-(Toisissa laskareissa)[wiki/viikon-2-kotitehtävät] oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
+[Toisissa laskareissa](wiki/viikon-2-kotitehtävät) oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
 
 Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
 
@@ -121,7 +121,7 @@ __yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synon
 
 ## 6.
 
-(AppsForFinland-kilpailuun)[http://www.apps4finland.fi] osallistuvan "STOPPI-sovelluksen" http://www.apps4finland.fi/kilpailutyo/stoppi/ toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
+[AppsForFinland-kilpailuun](http://www.apps4finland.fi) osallistuvan "STOPPI-sovelluksen" http://www.apps4finland.fi/kilpailutyo/stoppi/ toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
 
 bq. Matkustaja menee pysäkille, jolta haluaa päästä kyytiin tiettyyn bussiin. Matkustaja käynnistää sovelluksen matkapuhelimessaan. Puhelin tunnistaa pysäkin GPS-paikannusjärjestelmän avulla. Puhelin ilmoittaa sijaintinsa HSL:n verkkopalveluun, joka palauttaa puhelimelle listan pysäkille lähiaikoina saapuvista busseista. HSL:n verkkopalvelu siis tietää kaikkien bussien sijainnin, bussien säännöllisesti lähettämien GPS-paikannustietojen perusteella. Matkustaja valitsee puhelimen näytöllä näytetyistä busseista haluamansa ja painaa pysäytyspyyntönappia. HSL:n verkkopalvelu välittää pysäytyspyynnön bussille ja kertoo puhelimen sovellukselle bussin odotetun saapumisajan. Bussin karttapaikannuslaite osaa varottaa bussin kuljettajaa lähestyttäessä pysäkkiä, jolta on tehty pysähtymispyyntö. Näin bussin kuljettaja osaa vähentää nopeutta pysäkkiä lähestyttäessä. Puhelimen sovellus kysyy säännöllisin väliajoin HSL:n verkkopalvelulta bussin sijaintitiedot ja bussin ollessa lähestymässä pysäkkiä, sovellus ilmaisee asian matkustajalle.
 

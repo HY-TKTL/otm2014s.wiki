@@ -1,6 +1,6 @@
 ## 1 Lyyrakortti ja kassapääte: testit kortille
 
-Ohjelmoinnin perusteiden viikolla (5 tehtävissä 86)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate]  toteutettiin "tyhmä" Lyyrakortti ja Kassapääte. 
+Ohjelmoinnin perusteiden viikolla [5 tehtävissä 86](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate)  toteutettiin "tyhmä" Lyyrakortti ja Kassapääte. 
 
 Rahan käsittely double-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
 
@@ -118,7 +118,7 @@ public class Kassapaate {
 
 ```
 
-Hae (täältä)[//raw/master/koodi/Unicafe.zip] zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla. Projekti ei ole samanlainen kuin normaalisti käyttämämme NetBeans-projektit vaan ns. Maven-projekti. Voit toimia kuitenkin täysin samaan tapaan kuin olet aina käyttänyt NetBeansia. Ensimmäisellä suorituskerroilla ohjelman suorituskerroilla ohjelman suorittamiseen menee hieman normaalia kauemmin. 
+Hae [täältä](//raw/master/koodi/Unicafe.zip) zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla. Projekti ei ole samanlainen kuin normaalisti käyttämämme NetBeans-projektit vaan ns. Maven-projekti. Voit toimia kuitenkin täysin samaan tapaan kuin olet aina käyttänyt NetBeansia. Ensimmäisellä suorituskerroilla ohjelman suorituskerroilla ohjelman suorittamiseen menee hieman normaalia kauemmin. 
 
 Testien suorittaminen onnistuu valitsemalla Run ja Test project tai painamalla Alt+F6. JUnit-ohjeessa neuvottiin myös miten saat lisättyä oman testiensuoritusnapin. 
 
@@ -142,7 +142,7 @@ Tehdään JUnit-testit ensin Lyyrakortille.
 
 Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi  on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuun. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaarjoa koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentijen valintatilanteita. 
 
-Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi (Cobertura)[http://cobertura.github.io/cobertura/] joka mittaa sekä lause- että haarautumakattavuuden.
+Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden.
 
 Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__
 
@@ -166,7 +166,7 @@ Erityinen huomio kannattaa kiinnittää ns. raja-arvoihin:
 
 * toimiiko kortilla ostaminen jos rahaa on jäljellä täsmälleen lounaan hinnan verran?
 
-Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme hyvyyttä (PIT-työkalun)[http://pitest.org/] avulla.
+Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme hyvyyttä [PIT-työkalun](http://pitest.org/) avulla.
 
 Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksessa on kyse:
 

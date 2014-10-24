@@ -1,10 +1,10 @@
-Ennen laskareita tee (etukäteen tehtävät tehtävät)[wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t]
+Ennen laskareita tee [etukäteen tehtävät tehtävät](wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t)
 
 Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
 ## 1 
 
-* tutustu (JUnit-ohjeeseen)[wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n]
+* tutustu [JUnit-ohjeeseen](wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n)
 * lukiessasi tee testit myös itse
 * lisää lopuksi lyyrakortille seuraavat testit:
 ** maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
@@ -18,7 +18,7 @@ Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekem
 
 ## 2
 
-Ohjelmoinnin perusteiden tehtävässä 78 (ks. (tehtävänanto)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#78kello_laskurin_avulla)] ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
+Ohjelmoinnin perusteiden tehtävässä 78 [ks. (tehtävänanto](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#78kello_laskurin_avulla)) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
 
 ``` java
 public class YlhaaltaRajoitettuLaskuri {
@@ -79,7 +79,7 @@ Tee laskurille seuraavat testit:
 
 ## 3
 
-* tutustu (debuggeriohjeeseen)[wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n]
+* tutustu [debuggeriohjeeseen](wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
 * lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
 ## 4
@@ -101,7 +101,7 @@ public class Paaohjelma {
          
         int i = 0;
         while (i < 602) {
-            System.out.println(tunnit + ":( + minuutit + )["] +sekunnit);
+            System.out.println[tunnit + ":( + minuutit + ](") +sekunnit);
             sekunnit.seuraava();
             if (sekunnit.arvo() == 0) {
                 minuutit.seuraava();
@@ -119,7 +119,7 @@ Seuraa debuggerin avulla kellon etenemistä, ensin aikaan 23:51:00 ja sitten vuo
 
 ## 5
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle (Lukutilasto)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#79lukutilasto]
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle [Lukutilasto](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#79lukutilasto)
 
 Lukutilaston koodi:
 

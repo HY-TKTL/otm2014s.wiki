@@ -1,9 +1,9 @@
 ## Tärkeät linkit
 
 * Luentokalvot: 
-(yleiset asiat)[../blob/master/luennot/yleiset.pdf?raw=true] (luento1)[../blob/master/luennot/luento1.pdf?raw=true] (luento2)[../blob/master/luennot/luento2.pdf?raw=true] (luento3)[../blob/master/luennot/luento3.pdf?raw=true] (luento4)[../blob/master/luennot/luento4.pdf?raw=true] (luento5)[../blob/master/luennot/luento5.pdf?raw=true] (luento6)[../blob/master/luennot/luento6.pdf?raw=true]
-* (luentomoniste)[http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf] (ei kata koko kurssia)
-* (laskarit)[wiki/Laskarit]
+[yleiset asiat](../blob/master/luennot/yleiset.pdf?raw=true) [luento1](../blob/master/luennot/luento1.pdf?raw=true) [luento2](../blob/master/luennot/luento2.pdf?raw=true) [luento3](../blob/master/luennot/luento3.pdf?raw=true) [luento4](../blob/master/luennot/luento4.pdf?raw=true) [luento5](../blob/master/luennot/luento5.pdf?raw=true) [luento6](../blob/master/luennot/luento6.pdf?raw=true)
+* [luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
+* [laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
 * Ensimmäinen luento: ti 28.10 klo 14-17 luokassa A111
@@ -16,7 +16,7 @@
 * Leo Leppänen
 * Mikko Kumara
 
-Sähköpostit ja muut yhteystiedot löydät laitoksen (Henkilöstö)[http://www.cs.helsinki.fi/henkilosto]-sivun kautta.
+Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
 
 ## Luennot
 
@@ -42,7 +42,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | Pe 09-12 | B221   | Leo Leppänen		 |
 | Pe 09-12 | BK107  | Joni Salmi		 |
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset (täällä)[wiki/Laskarit]
+tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
 ## Arvosteluperusteet
 
@@ -64,9 +64,9 @@ Kurssikoe alustavasti Ke 17.12. kello 17.00 saleissa A111 ja B123. Tarkista koke
 
 ## Kirjallisuus ja materiaali
 
-* (Luentomoniste)[http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf] (luvut 1-6)
-* Luentokalvot: (yleiset asiat)[../blob/master/luennot/yleiset.pdf?raw=true] (luento1)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento1.pdf?raw=true] (luento2)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento2.pdf?raw=true] (luento3)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento3.pdf?raw=true] (luento4)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento4.pdf?raw=true] (luento5)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento5.pdf?raw=true] (luento6)[https://github.com/mluukkai/OTM2013../blob/master/luennot/luento6.pdf?raw=true]
-* (Laskarit ja niihin liittyvä lisämateriaali)[wiki/Laskarit] 
+* [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (luvut 1-6)
+* Luentokalvot: [yleiset asiat](../blob/master/luennot/yleiset.pdf?raw=true) [luento1](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento1.pdf?raw=true) [luento2](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento2.pdf?raw=true) [luento3](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento3.pdf?raw=true) [luento4](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento4.pdf?raw=true) [luento5](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento5.pdf?raw=true) [luento6](https://github.com/mluukkai/OTM2013../blob/master/luennot/luento6.pdf?raw=true)
+* [Laskarit ja niihin liittyvä lisämateriaali](wiki/Laskarit) 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
 
@@ -77,17 +77,17 @@ Opiskelun tukena voi käyttää esim. seuraavia kirjoja:
 
 Verkosta löytyy paljon vaihtelevatasoista UML-materiaalia, mm:
 
-* Larmanin kirjan luvut 2, 5 ja 6 (täällä)[wiki/index.php?title=Articles]
-* (Allen Holub's UML Quick Reference)[http://www.holub.com/goodies/uml/] on kompakti tiivistelmä tärkeimpien UML-kaavioiden käytöstä
-* Alistair Cockburnin (käyttötapauspohja)[http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf]
+* Larmanin kirjan luvut 2, 5 ja 6 [täällä](wiki/index.php?title=Articles)
+* [Allen Holub's UML Quick Reference](http://www.holub.com/goodies/uml/) on kompakti tiivistelmä tärkeimpien UML-kaavioiden käytöstä
+* Alistair Cockburnin [käyttötapauspohja](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf)
 
 Jos löydät hyvää materiaalia verkosta, kerro niin lisätään linkki tänne!
 
 ## Työkaluja
 
 Ehkä suositeltavimpia kaavionpiirtotyökaluja ovat verkossa toimivat:
-* (http://yuml.me/)[http://yuml.me/] luokka- ja käyttötapauskaavioihin  
-* (https://www.websequencediagrams.com/)[https://www.websequencediagrams.com/] sekvenssikaavioihin 
+* [http://yuml.me/](http://yuml.me/) luokka- ja käyttötapauskaavioihin  
+* [https://www.websequencediagrams.com/](https://www.websequencediagrams.com/) sekvenssikaavioihin 
 
 Laitoksella on opiskelijalisenssi
-(Magic Draw)[https://www.cs.helsinki.fi/intranet/group/cinco/teaching/md/] -ohjelmistoon
+[Magic Draw](https://www.cs.helsinki.fi/intranet/group/cinco/teaching/md/) -ohjelmistoon

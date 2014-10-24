@@ -1,6 +1,6 @@
 ## 1
 
-Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän (89)[https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#89kellosta_olio] kellosta. Kellon ja sen "viisareina( toimivien rajoitettujen laskurien koodi seuraavassa:
+Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän [89](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#89kellosta_olio) kellosta. Kellon ja sen "viisareina( toimivien rajoitettujen laskurien koodi seuraavassa:
 
 ``` java
 public class Kello {

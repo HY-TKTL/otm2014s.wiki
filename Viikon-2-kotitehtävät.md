@@ -1,9 +1,9 @@
 Viikon 2 laskarit pidetään salissa B221.
 
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä (täällä)[wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4] oleva tehtävä
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävä
 
-Tehtävät 1 ja 2 käsittelevät (viikon 1 kalvojen)[../blob/master/luennot/luento1.pdf?raw=true] 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
-(kalvot 13-33 ja 44-48)[../blob/master/luennot/luento2.pdf?raw=true]
+Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](../blob/master/luennot/luento1.pdf?raw=true) 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
+[kalvot 13-33 ja 44-48](../blob/master/luennot/luento2.pdf?raw=true)
 
 ## 1
 
@@ -17,12 +17,12 @@ Tunnista tietojärjestelmän käyttäjät ja mieti minkälaisia käyttötapauksi
 
 Kuvaa edellisen tehtävän käyttötapauksista __kaksi__ tarkemmalla tasolla. 
 
-Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta (http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf)[http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf,]  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__ tarkemman version yhteydessä on käytetty.
+Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta [http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf,)  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__ tarkemman version yhteydessä on käytetty.
 
 ## 3
 
 Mallinna Ohjelmoinnin perusteiden tehtävän 89 Kello Java-koodi luokkakaaviona. Kellon koodi löytyy
-(viime viikon laskareista)[wiki/viikon-1-kotiteht%C3%A4v%C3%A4t]
+[viime viikon laskareista](wiki/viikon-1-kotiteht%C3%A4v%C3%A4t)
 
 Tee luokkakaavio tarkasti (merkitse kaikki metodit ja attribuutit). Jatkossa riittää että luokkakaavioon merkataan kulloisenkin käyttötilanteen suhteen tärkeimmät metodit/attribuutit. Yleensä ei merkata kuin korkeintaan julkiset metodit ja attribuutit, ei aina niitäkään.
 

@@ -13,4 +13,4 @@ Noudata viikon 5 luentokalvojen 35-52 tyyliä:
 ** käyttöliittymä kommunikoi ohjausolion kanssa
 * mieti minkä olion vastuulle mikin heittovuoron läpiviemiseen liittyvä toiminto on mielekästä laittaa
 ** älä laita ohjausolioa tekemään kaikkiea
-** kannattaa noudattaa ns. (tell, do not ask -periaatettaa)[http://pragprog.com/articles/tell-dont-ask]  "That is, you should endeavor to tell objects what you want them to do; do not ask them questions about their state, make a decision, and then tell them what to do."
+** kannattaa noudattaa ns. [tell, do not ask -periaatettaa](http://pragprog.com/articles/tell-dont-ask)  "That is, you should endeavor to tell objects what you want them to do; do not ask them questions about their state, make a decision, and then tell them what to do."
