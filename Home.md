@@ -1,7 +1,6 @@
 ## Tärkeät linkit
 
-* Luentokalvot: 
-[yleiset asiat](../raw/master/luennot/yleiset.pdf?raw=true) [luento1](../raw/master/luennot/luento1.pdf?raw=true) [luento2](../raw/master/luennot/luento2.pdf?raw=true) [luento3](../raw/master/luennot/luento3.pdf?raw=true) [luento4](../raw/master/luennot/luento4.pdf?raw=true) [luento5](../raw/master/luennot/luento5.pdf?raw=true) [luento6](../raw/master/luennot/luento6.pdf?raw=true)
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true)
 * [luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [laskarit](wiki/Laskarit)
 
@@ -67,7 +66,7 @@ Kurssikoe alustavasti Ke 17.12. kello 17.00 saleissa A111 ja B123. Tarkista koke
 ## Kirjallisuus ja materiaali
 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (luvut 1-6)
-* Luentokalvot: [yleiset asiat](../raw/master/luennot/yleiset.pdf?raw=true) [luento1](../raw/master/luennot/luento1.pdf?raw=true) [luento2](../raw/master/luennot/luento2.pdf?raw=true) [luento3](../raw/master/luennot/luento3.pdf?raw=true) [luento4](../raw/master/luennot/luento4.pdf?raw=true) [luento5](../raw/master/luennot/luento5.pdf?raw=true) [luento6](../raw/master/luennot/luento6.pdf?raw=true)
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true)
 * [Laskarit ja niihin liittyvä lisämateriaali](wiki/Laskarit) 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
