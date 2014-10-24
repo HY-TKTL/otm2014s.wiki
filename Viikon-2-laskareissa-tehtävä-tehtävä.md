@@ -15,6 +15,6 @@ Kaikki ostokset on siis pakko tehdä luottokortilla. Luottokorttimaksut tapahtuv
 * Tunnistakaa verkkokaupan käyttäjät
 * Listatkaa kaikki verkkokaupan käyttötapaukset. Käyttötapauksesta riittää mainita nimi, käyttäjät, esiehto ja jälkiehto sekä käyttötapauksen kulku lyhyesti (kalvon 42 tapaan)
 * HUOM: suositaan pienen osatoiminnallisuuden sisältäviä käyttötapauksia, esim. "asiakas valitsee tuotteita ja täyttää laskutustietonsa ja suorittaa maksun" on liian monta toiminnallisuutta sisältävä käyttötapaus ja kannattaa jakaa useaan erilliseen käyttötapaukseen
-** isompi toiminnallisuus koostetaan pienten käyttötapausten avulla
-** pienelle käyttötapaukselle tulee merkitä esiehdoksi ne aiemmat käyttötapaukset jotka oletetaan suoritetuksi ennen kuin käyttötapaus voidaan suorittaa (esim. ostoksen voi poistaa ostoskorista vain jos siellä on jo ostos)
+    - isompi toiminnallisuus koostetaan pienten käyttötapausten avulla
+    - pienelle käyttötapaukselle tulee merkitä esiehdoksi ne aiemmat käyttötapaukset jotka oletetaan suoritetuksi ennen kuin käyttötapaus voidaan suorittaa (esim. ostoksen voi poistaa ostoskorista vain jos siellä on jo ostos)
 * Piirtäkä käyttötapauskaavio
