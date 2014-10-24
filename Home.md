@@ -1,8 +1,8 @@
 ## Tärkeät linkit
 
 * Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true)
-* [luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
-* [laskarit](wiki/Laskarit)
+* [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
+* [Laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
 * Ensimmäinen luento: ti 28.10 klo 14-17 luokassa A111
@@ -43,7 +43,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | Pe 09-12 | B221   | Leo Leppänen       |
 | Pe 09-12 | BK107  | Joni Salmi         |
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
+Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
 ## Arvosteluperusteet
 
