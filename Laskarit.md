@@ -38,3 +38,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-6-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+
+## Laskari 7
+
+* Tehtävät:
+   - TBA
