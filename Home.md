@@ -1,5 +1,7 @@
 ## Tärkeät linkit
 
+Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materiaalia.
+
 * Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true)
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](wiki/Laskarit)
