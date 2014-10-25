@@ -27,6 +27,8 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 |  18.11. | Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72 |
 |  25.11. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development   |	73-99 			   |
 |  2.12.  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+|  9.12.  | Sala-aihe, hieman kertausta  | |
+
 
 ## Laskarit
 
@@ -87,8 +89,10 @@ Jos löydät hyvää materiaalia verkosta, kerro niin lisätään linkki tänne!
 ## Työkaluja
 
 Ehkä suositeltavimpia kaavionpiirtotyökaluja ovat verkossa toimivat:
+* [https://www.draw.io/](https://www.draw.io/) luokka-, sekvenssi- ja käyttötapauskaavioihin
 * [http://yuml.me/](http://yuml.me/) luokka- ja käyttötapauskaavioihin  
 * [https://www.websequencediagrams.com/](https://www.websequencediagrams.com/) sekvenssikaavioihin 
+
 
 Laitoksella on opiskelijalisenssi
 [Magic Draw](https://www.cs.helsinki.fi/intranet/group/cinco/teaching/md/) -ohjelmistoon
