@@ -14,7 +14,7 @@ public interface Lypsava {
 public class Lehma implements Lypsava, Eleleva {
     private static final String[] NIMIA = new String[] {
         "Anu", "Arpa", "Essi", "Heluna", "Hely",
-        "Hento", "Hilke", "Hilsu", "Hymy", "Ihq", "Ilme", "Ilo",
+        "Hento", "Hilke", "Hilsu", "Hymy", "Doge", "Ilme", "Ilo",
         "Jaana", "Jami", "Jatta", "Laku", "Liekki",
         "Mainikki", "Mella", "Mimmi", "Naatti",
         "Nina", "Nyytti", "Papu", "Pullukka", "Pulu",
