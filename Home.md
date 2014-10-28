@@ -42,12 +42,12 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| Ke 09-12 | B221   | Arto Vihavainen    |
+| Ke 09:30-12 | B221   | Arto Vihavainen    |
 | Ke 14-17 | B221   | Mikko Kumara       |
-| To 09-12 | B221   | Lassi Vapaakallio  |
+| To 09:30-12 | B221   | Lassi Vapaakallio  |
 | To 14-17 | B221   | Joni Salmi         |
-| Pe 09-12 | B221   | Leo Leppänen       |
-| Pe 09-12 | BK107  | Joni Salmi         |
+| Pe 09:30-12 | B221   | Leo Leppänen       |
+| Pe 09:30-12 | BK107  | Joni Salmi         |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
