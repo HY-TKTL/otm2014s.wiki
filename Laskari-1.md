@@ -101,7 +101,7 @@ public class Paaohjelma {
          
         int i = 0;
         while (i < 602) {
-            System.out.println[tunnit + ":( + minuutit + ](") +sekunnit);
+            System.out.println(tunnit + ":" + minuutit + ":" + sekunnit);
             sekunnit.seuraava();
             if (sekunnit.arvo() == 0) {
                 minuutit.seuraava();
