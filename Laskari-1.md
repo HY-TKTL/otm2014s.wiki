@@ -162,7 +162,7 @@ public class Lukutilasto {
 ``` java
 public void testi() {
     double tulos = testattavaMetodi();
-    double odotettu = 1,25;
+    double odotettu = 1.25;
 
     assertEquals(odotettu, tulos, 0.001);
 }
