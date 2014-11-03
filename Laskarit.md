@@ -5,6 +5,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Etukäteen tehtävät](viikon-1-kotiteht%C3%A4v%C3%A4t)  
    - [Paikanpäällä tehtävät](laskari-1)
+* Mallivastaukset:
+   - [Paikanpäällä tehtävät](Viikon-1-paikanpäällä-tehtävien-tehtävien-mallivastaus)
 
 * [JUnit-ohje](Ohje-JUnit%3Ain-k%C3%A4ytt%C3%B6%C3%B6n)
 * [Debuggeriohje](Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
