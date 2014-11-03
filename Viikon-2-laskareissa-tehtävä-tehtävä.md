@@ -1,6 +1,6 @@
 **Jakaantukaa 3-5 hengen ryhmiin**
 
-Oluen verkkomyynti sallitaan Suomessa vuodesta 2015 alkaen. Kumpula Biershopin toimitusjohtaja Arto Vihavainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Arton visio sovelluksesta on seuraava:
+Oluen verkkomyynti sallitaan Suomessa vuodesta 2015 alkaen. Kumpula Biershopin toimitusjohtaja Matti Luukkainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Matin visio sovelluksesta on seuraava:
 
 Haluamme markkinoille niin pian kuin mahdollista. Sen takia onkin tärkeää että ensin laitetaan kaupan perustoiminnallisuus kuntoon, lisätoimintoja ehdimme viritellä sivuille myöhemminkin.
 
@@ -17,4 +17,4 @@ Kaikki ostokset on siis pakko tehdä luottokortilla. Luottokorttimaksut tapahtuv
 * HUOM: suositaan pienen osatoiminnallisuuden sisältäviä käyttötapauksia, esim. "asiakas valitsee tuotteita ja täyttää laskutustietonsa ja suorittaa maksun" on liian monta toiminnallisuutta sisältävä käyttötapaus ja kannattaa jakaa useaan erilliseen käyttötapaukseen
     - isompi toiminnallisuus koostetaan pienten käyttötapausten avulla
     - pienelle käyttötapaukselle tulee merkitä esiehdoksi ne aiemmat käyttötapaukset jotka oletetaan suoritetuksi ennen kuin käyttötapaus voidaan suorittaa (esim. ostoksen voi poistaa ostoskorista vain jos siellä on jo ostos)
-* Piirtäkä käyttötapauskaavio
+* Piirtäkää käyttötapauskaavio
