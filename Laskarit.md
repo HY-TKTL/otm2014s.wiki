@@ -15,7 +15,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
     - [Etukäteen tehtävät](viikon-2-kotiteht%C3%A4v%C3%A4t)  
     - [Paikanpäällä tehtävät](viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
-* Mallivastaukset
+* Mallivastaukset:
     - [Etukäteen tehtävät](Viikon-2-kotitehtävien-mallivastaukset)
     - [Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop.pdf)
 
@@ -24,6 +24,9 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-3-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+* Mallivastaukset:
+    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
+    - [Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)
 
 ## Laskari 4
 
