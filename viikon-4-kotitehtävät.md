@@ -122,7 +122,7 @@ Etene samaan tapaan kuin luennon elokuvateatteri- ja kampaamoesimerkeissä, eli 
 
 Huomioi luennon 3 kalvon 33 toteamus:
 
-__yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee}__
+__yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee__
 
 ## 6
 
