@@ -35,7 +35,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Paikanpäällä tehtävät](viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 * Mallivastaukset:
    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf)
-   - [Paikanpäällä tehtävät]()
+   - [Paikanpäällä tehtävät](Viikon-4-paikanpäällä-tehtävien-tehtävien-mallivastaus)
 
 ## Laskari 5
 
