@@ -30,7 +30,7 @@ Kuvaa sekvenssikaaviona mitä tapahtuu kun main suoritetaan. Piirrä myös koodi
 
 ##  3 
 
-Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin viikon 4 [tehtävänä 138](wiki/Maatilasimulaattori)
+Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin viikon 4 [tehtävänä 138](Maatilasimulaattori)
 
 
 ## 4  
