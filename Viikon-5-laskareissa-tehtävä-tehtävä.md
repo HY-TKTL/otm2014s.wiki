@@ -4,7 +4,7 @@ Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohje
 
 Kuten toissaviikon [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
-![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/josalmi/otm2014/2.png)
 
 Luokka Tuote on hyvin suoraviivainen. Tuotteesta tiedetään nimi, hinta ja varastosaldo:
 
@@ -139,7 +139,7 @@ Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuit
 
 Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](../raw/master/koodi/TestDrivenDevelopment.zip) 
 
-**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](https://github.com/HY-TKTL/otm2014s/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).)
+**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).)
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
@@ -164,7 +164,7 @@ Huom: Joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuotetta** vaan luomansa Ostos-olion joka "tietää" mistä tuotteesta on kysymys.
 
-![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/josalmi/otm2014/3.png)
 
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
@@ -212,7 +212,7 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
 
 Eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
 
-![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp)
+![Kuva](http://www.cs.helsinki.fi/u/josalmi/otm2014/4.png)
 
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*
 
