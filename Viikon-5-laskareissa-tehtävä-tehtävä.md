@@ -139,7 +139,7 @@ Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuit
 
 Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](../raw/master/koodi/TestDrivenDevelopment.zip) 
 
-**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](Ohje-JUnit:in-käyttöön).)
+**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ([JUnit-ohjeita täällä](Ohje-JUnit%3Ain-k%C3%A4ytt%C3%B6%C3%B6n).)
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
