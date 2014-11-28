@@ -14,7 +14,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 
 ## Ohjaajat
 * Arto Vihavainen
-* Joni Salmi
+* Joni Salmi (josalmi [at] cs helsinki fi)
 * Lassi Vapaakallio
 * Leo Leppänen
 * Mikko Kumara
