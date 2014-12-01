@@ -96,8 +96,3 @@ Luentomonisteessa ja monisteessa mainituilla www-sivuilla on lueteltu joitain ko
 
 Etsi omista ohjelmoinnin perusteiden ja ohjelmoinnin jatkokurssin laskarivastauksistasi tai mallivastauksista tai luentomateriaalista ainakin 4 esimerkkiä, joissa esiintyy jotain koodihajuja.
 
-## 8
-
-*Anna kurssipalautetta* osoitteessa [http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
-
-Haluamme paljon palautetta: mikä toimi, mikä ei, mitä käsiteltiin liikaa mitä liian vähän, jne.
