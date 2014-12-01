@@ -80,7 +80,7 @@ Luokilla tulisi olla vain yksi selkeä vastuu. Vastuulla oikeastaan tarkoitetaan
 
 *Favor composition over inheritance*
 
-Rakenna toiminnallisuutta monimutkaisen perintähierarkian sijaan liittämällä yhteen joukko selkeän vastuun omaavia "pieniä"~olioita. Hyvänä esimerkkinä tästä ohjelmoinnin jatkokurssin viikon 4 __MuistavaTuotevarasto__ jota käsiteltiin luennolla
+Rakenna toiminnallisuutta monimutkaisen perintähierarkian sijaan liittämällä yhteen joukkoon selkeän vastuun omaavia "pieniä"~olioita. Hyvänä esimerkkinä tästä ohjelmoinnin jatkokurssin viikon 4 __MuistavaTuotevarasto__ jota käsiteltiin luennolla
 
 Tämän periaatteen soveltaminen on siis yksi keino, jonka avulla saadaan oliot noudattamaan single responsibility -periaatetta.
 
