@@ -56,4 +56,5 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 7
 
 * Tehtävät:
-   - TBA
+   - [Etukäteen tehtävät](Viikon-7-kotiteht%C3%A4v%C3%A4t) 
+   - Paikan päällä tehdään käyttöliittymäideointia.
