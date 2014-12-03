@@ -1,4 +1,4 @@
-## 1-6 (2 / koetehtävä)
+## 1-3 (2 p / koetehtävä)
 
 Lataa osoitteessa [http://www.cs.helsinki.fi/u/mluukkai/otm2012/koe121212.pdf](http://www.cs.helsinki.fi/u/mluukkai/otm2012/koe121212.pdf) oleva vanha kurssikoe, ja tee se paperille. Käytä tukena kurssin materiaalia ja aiempia muistiinpanojasi. Palauta paperi laskuharjoitusten alussa.
 
