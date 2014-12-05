@@ -52,6 +52,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-6-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+* Mallivastaukset:
+   - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf)
 
 ## Laskari 7
 
