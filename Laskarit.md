@@ -25,8 +25,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Etukäteen tehtävät](Viikon-3-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 * Mallivastaukset:
-    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
-    - [Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)
+    - [Etukäteen tehtävät]()
+    - [Paikanpäällä tehtävät]()
 
 ## Laskari 4
 
@@ -34,8 +34,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Etukäteen tehtävät](Viikon-4-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 * Mallivastaukset:
-   - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf)
-   - [Paikanpäällä tehtävät](Viikon-4-paikanpäällä-tehtävien-tehtävien-mallivastaus)
+   - [Etukäteen tehtävät]()
+   - [Paikanpäällä tehtävät]()
 
 ## Laskari 5
 
@@ -43,9 +43,9 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Etukäteen tehtävät](Viikon-5-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 * Mallivastaukset:
-   - [Etukäteen tehtävien tehtävät 1-6](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli5.pdf)
-   - [Etukäteen tehtävien tehtävä 7](Viikon-5-kotitehtävän-7-mallivastaus)
-   - [Paikanpäällä tehtävät](Viikon-5-paikanpäällä-tehtävien-tehtävien-mallivastaukset)
+   - [Etukäteen tehtävien tehtävät 1-6]()
+   - [Etukäteen tehtävien tehtävä 7]()
+   - [Paikanpäällä tehtävät]()
 
 ## Laskari 6
 
@@ -53,7 +53,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Etukäteen tehtävät](Viikon-6-kotiteht%C3%A4v%C3%A4t) 
    - [Paikanpäällä tehtävät](viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 * Mallivastaukset:
-   - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf)
+   - [Etukäteen tehtävät]()
 
 ## Laskari 7
 
